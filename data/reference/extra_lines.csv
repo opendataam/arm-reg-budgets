@@ -1,0 +1,26 @@
+line_code,classification,parent_code,level,article_code,name_hy,name_en,name_ru
+1111+1112,revenue,1110,3,,Հողի հարկ և գույքահարկ (շենքեր և շինություններ),Land tax and property tax on buildings,Земельный налог и налог на здания и сооружения
+1111+1120,revenue,1100,2,,Ընդամենը գույքահարկ,"Property tax, total (buildings and vehicles)","Налог на имущество, всего (здания и транспорт)"
+1210+1230,revenue,1200,2,,Ընթացիկ արտաքին պաշտոնական դրամաշնորհներ,"Current external official grants, total","Текущие внешние официальные гранты, всего"
+1220+1240,revenue,1200,2,,Կապիտալ արտաքին պաշտոնական դրամաշնորհներ,"Capital external official grants, total","Капитальные внешние официальные гранты, всего"
+1251+1254,revenue,1250,3,,Պետական բյուջեից տրամադրվող դոտացիաներ,"Subsidies (dotations) from the state budget, total","Дотации из государственного бюджета, всего"
+1381+1382,revenue,1380,3,,Կապիտալ ոչ պաշտոնական դրամաշնորհներ՝ գույքի իրացումից և դրամական միջոցներից,"Capital unofficial grants from property sales and cash, total","Капитальные неофициальные гранты от реализации имущества и денежных средств, всего"
+1391+1393,revenue,1390,3,,Գույքի վնասի փոխհատուցում և օրենքով սահմանված այլ եկամուտներ,Compensation for damage to property and other revenues established by law,Возмещение ущерба имуществу и прочие доходы по закону
+4110+4120,economic,4100,3,,Դրամով և բնեղեն աշխատավարձեր և հավելավճարներ,Salaries and supplements in cash and in kind,Заработная плата и надбавки в денежной и натуральной форме
+5120+5130,economic,5100,3,,Մեքենաներ և սարքավորումներ և այլ հիմնական միջոցներ,"Machinery, equipment and other fixed assets","Машины, оборудование и прочие основные средства"
+M01,memo,1000,1,,Սեփական եկամուտներ (առանց պաշտոնական դրամաշնորհների),Own revenues (without official grants),Собственные доходы (без официальных грантов)
+M02,memo,1351,4,,Աղբահանության վճար,Waste collection fee,Плата за вывоз мусора
+M03,memo,1250,3,,Երաժշտական և արվեստի դպրոցներին տրամադրվող միջոցներ,Funds for music and art schools,Средства для музыкальных и художественных школ
+M04,memo,1254,4,,Համայնքներին տրամադրվող այլ դոտացիա,Other dotation to communities,Прочая дотация общинам
+M05,memo,1360,3,,Ընդամենը տույժերի և տուգանքների գումարները,"Penalties and fines, total","Суммы пеней и штрафов, всего"
+M06,memo,8190,3,,Վարչական բյուջեի տարեսկզբի մնացորդ,Balance of the administrative budget at the beginning of the year,Остаток административного бюджета на начало года
+M07,memo,8190,3,,Ֆոնդային բյուջեի տարեսկզբի մնացորդ,Balance of the fund budget at the beginning of the year,Остаток фондового бюджета на начало года
+M08,memo,1000,1,,ԴԱՀԿ միջոցով գանձված գումարներ՝ վարչական բյուջե,"Amounts collected by the Compulsory Enforcement Service, administrative budget","Суммы, взысканные Службой принудительного исполнения, административный бюджет"
+M09,memo,1000,1,,ԴԱՀԿ միջոցով գանձված գումարներ՝ ֆոնդային բյուջե,"Amounts collected by the Compulsory Enforcement Service, fund budget","Суммы, взысканные Службой принудительного исполнения, фондовый бюджет"
+M10,memo,1000,1,,ԴԱՀԿ միջոցով գանձված գումարներ,Amounts collected by the Compulsory Enforcement Service,"Суммы, взысканные Службой принудительного исполнения"
+M11,memo,1110,3,,Գանձված հողի հարկի ապառք,Collected arrears of land tax,Взысканная недоимка по земельному налогу
+M12,memo,1110,3,,Գանձված գույքահարկի ապառք,Collected arrears of property tax,Взысканная недоимка по налогу на имущество
+M13,memo,1110,3,,Հողի հարկի ապառք,Arrears of land tax,Недоимка по земельному налогу
+M14,memo,1110,3,,Գույքահարկի ապառք,Arrears of property tax,Недоимка по налогу на имущество
+M15,memo,1350,3,,Մանկապարտեզի ծնողական վճարներ,Parental fees for kindergartens,Родительская плата за детские сады
+M16,memo,1110,3,,Անշարժ գույքի հարկի ապառք,Arrears of real estate tax,Недоимка по налогу на недвижимое имущество

@@ -1,0 +1,17 @@
+measure,sort_order,name_hy,name_en,name_ru
+plan_annual,1,Տարեկան պլան,Annual plan,Годовой план
+plan_adjusted,2,Ճշտված տարեկան պլան,Adjusted annual plan,Уточнённый годовой план
+plan_period,3,Հաշվետու ժամանակաշրջանի պլան,Plan for the reporting period,План на отчётный период
+plan_q1,4,Պլան՝ I եռամսյակ,Plan for the first quarter,План на I квартал
+plan_h1,5,Պլան՝ I կիսամյակ,Plan for the first half-year,План на I полугодие
+plan_9m,6,Պլան՝ 9 ամիս,Plan for nine months,План на 9 месяцев
+actual,7,Փաստացի,Actual,Фактически
+cash,8,Դրամարկղային (վճարված),Cash (paid),Кассовое исполнение
+financing,9,Ֆինանսավորված,Financed,Профинансировано
+change,10,Փոփոխություն,Change,Изменение
+balance_start,11,Սկզբնական մնացորդ,Balance at the beginning of the period,Остаток на начало периода
+balance_end,12,Վերջնական մնացորդ,Balance at the end of the period,Остаток на конец периода
+debt_start,13,Պարտքը սկզբին,Debt at the beginning of the period,Задолженность на начало периода
+debt_end,14,Պարտքը վերջին,Debt at the end of the period,Задолженность на конец периода
+other,15,Այլ սյունակ,Other column,Прочая графа
+unknown,16,Չորոշված,Not determined,Не определён

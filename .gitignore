@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ruff_cache/
+.pytest_cache/
+.jupyter/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# working database and temporary build files
+data/*.duckdb
+data/*.duckdb.wal
+data/*.building.duckdb
+data/*.duckdb.zst.tmp
+data/*.tmp
+data/*.tmp.wal
+data/*.building
+
+# Parquet export, distributed as a release asset
+data/parquet/
+data/logs/
+data/release/
+
+# source archive and extraction cache: large, distributed as release assets
+data/raw/
+data/interim/

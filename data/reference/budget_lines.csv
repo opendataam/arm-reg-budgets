@@ -1,0 +1,527 @@
+line_code,classification,parent_code,level,article_code,name_hy,name_en,name_ru
+1000,revenue,,0,,Ընդամենը եկամուտներ,Total revenues,Всего доходов
+1100,revenue,1000,1,7100,Հարկեր և տուրքեր,Taxes and duties,Налоги и пошлины
+1110,revenue,1100,2,7131,Գույքային հարկեր անշարժ գույքից,Property taxes on real estate,Имущественные налоги на недвижимое имущество
+1111,revenue,1110,3,,Գույքահարկ համայնքների վարչական տարածքներում գտնվող շենքերի և շինությունների համար,Property tax on buildings and structures located in the administrative territories of communities,"Налог на имущество за здания и сооружения, расположенные на административных территориях общин"
+1112,revenue,1110,3,,Հողի հարկ համայնքների վարչական տարածքներում գտնվող հողի համար,Land tax on land located in the administrative territories of communities,"Земельный налог за землю, расположенную на административных территориях общин"
+1113,revenue,1110,3,,Համայնքի բյուջե մուտքագրվող անշարժ գույքի հարկ,Real estate tax credited to the community budget,"Налог на недвижимое имущество, зачисляемый в бюджет общины"
+1120,revenue,1100,2,7136,Գույքային հարկեր այլ գույքից,Property taxes on other property,Имущественные налоги на прочее имущество
+1121,revenue,1120,3,,Գույքահարկ փոխադրամիջոցների համար,Property tax on vehicles,Налог на имущество за транспортные средства
+1130,revenue,1100,2,7145,Ապրանքների օգտագործման կամ գործունեության իրականացման թույլտվության վճարներ,Fees for permits to use goods or carry out activities,Платежи за разрешения на использование товаров или осуществление деятельности
+1131,revenue,1130,3,,Տեղական տուրքեր,Local duties,Местные пошлины
+1132,revenue,1131,4,,"Համայնքի տարածքում նոր շենքերի, շինությունների (ներառյալ ոչ հիմնական) շինարարություն (տեղադրման) թույլտվության համար",For the permit for the construction (installation) of new buildings and structures (including ancillary ones) in the territory of the community,"За разрешение на строительство (установку) новых зданий, сооружений (включая неосновные) на территории общины"
+1133,revenue,1132,5,,Հիմնական շինությունների համար,For main structures,За основные строения
+1134,revenue,1132,5,,Ոչ հիմնական շինությունների համար,For ancillary structures,За неосновные строения
+1135,revenue,1131,4,,"Համայնքի վարչական տարածքում շենքերի, շինությունների, քաղաքաշինական այլ օբյեկտների վերակառուցման, ուժեղացման, վերականգնման, արդիականացման աշխատանքներ (բացառությամբ ՀՀ օրենսդրւթյամբ սահմանված` շինարարության թույլտվություն չպահանջվող դեպքերի) կատարելու թույլտվության համար","For the permit to carry out reconstruction, strengthening, restoration and modernisation works on buildings, structures and other urban development objects in the administrative territory of the community (except for cases established by RA legislation where no construction permit is required)","За разрешение на выполнение работ по реконструкции, укреплению, восстановлению, модернизации зданий, сооружений и других градостроительных объектов на административной территории общины (за исключением установленных законодательством РА случаев, когда разрешение на строительство не требуется)"
+1136,revenue,1131,4,,"Համայնքի վարչական տարածքում շենքերի, շինությունների, քաղաքաշինական այլ օբյեկտների քանդման թույլտվության համար","For the permit to demolish buildings, structures and other urban development objects in the administrative territory of the community","За разрешение на снос зданий, сооружений и других градостроительных объектов на административной территории общины"
+1137,revenue,1131,4,,"Համայնքի տարածքում ոգելից խմիչքների և (կամ) ծխախոտի արտադրանքի վաճառքի, իսկ հանրային սննդի օբյեկտներում` ոգելից խմիչքների և (կամ) ծխախոտի արտադրանքի իրացման թույլտվության համար","For the permit to sell alcoholic beverages and (or) tobacco products in the territory of the community and, at public catering facilities, to retail alcoholic beverages and (or) tobacco products","За разрешение на продажу спиртных напитков и (или) табачных изделий на территории общины, а на объектах общественного питания – на реализацию спиртных напитков и (или) табачных изделий"
+1138,revenue,1131,4,,Համայնքի տարածքում բացօթյա վաճառք կազմակերպելու թույլտվության համար,For the permit to organise outdoor sales in the territory of the community,За разрешение на организацию уличной торговли на территории общины
+1139,revenue,1131,4,,"Համայնքի տարածքում հեղուկ վառելիքի, սեղմված բնական կամ հեղուկացված նավթային գազերի մանրածախ առևտրի կետերում հեղուկ վառելիքի և (կամ) սեղմված բնական կամ հեղուկացված նավթային գազերի և տեխնիկական հեղուկների վաճառքի թույլտվության համար","For the permit to sell liquid fuel and (or) compressed natural or liquefied petroleum gas and technical fluids at retail outlets for liquid fuel, compressed natural or liquefied petroleum gas in the territory of the community","За разрешение на продажу жидкого топлива и (или) сжатого природного или сжиженного нефтяного газа и технических жидкостей в пунктах розничной торговли жидким топливом, сжатым природным или сжиженным нефтяным газом на территории общины"
+1140,revenue,1131,4,,"Համայնքի տարածքում առևտրի, հանրային սննդի, զվարճանքի, շահումով խաղերի և վիճակախաղերի կազմակերպման օբյեկտները, բաղնիքները (սաունաները), խաղատները ժամը 24.00-ից հետո աշխատելու թույլտվության համար","For the permit for trade, public catering, entertainment, gambling and lottery facilities, baths (saunas) and casinos in the territory of the community to operate after 24.00","За разрешение на работу после 24.00 объектов торговли, общественного питания, развлечений, организации азартных игр и лотерей, бань (саун) и казино на территории общины"
+1141,revenue,1131,4,,Համաքաղաքային կանոններին համապատասխան Երևան քաղաքի և քաղաքային համայնքների տարածքում ընտանի կենդանիներ պահելու թույլտվության համար,For the permit to keep pets in the territory of Yerevan city and urban communities in accordance with city-wide rules,За разрешение на содержание домашних животных на территории города Еревана и городских общин в соответствии с общегородскими правилами
+1142,revenue,1131,4,,Համայնքի տարածքում արտաքին գովազդ տեղադրելու թույլտվության համար,For the permit to place outdoor advertising in the territory of the community,За разрешение на размещение наружной рекламы на территории общины
+1143,revenue,1131,4,,Համայնքի արխիվից փաստաթղթերի պատճեներ և կրկնօրինակներ տրամադրելու համար,For providing copies and duplicates of documents from the community archive,За предоставление копий и дубликатов документов из архива общины
+1144,revenue,1131,4,,Համայնքի տարածքում մարդատար տաքսու (բացառությամբ երթուղային տաքսիների) ծառայություն իրականացնելու թույլտվության համար,For the permit to operate a passenger taxi service (except fixed-route taxis) in the territory of the community,За разрешение на осуществление услуг пассажирского такси (за исключением маршрутных такси) на территории общины
+1145,revenue,1131,4,,Թանկարժեք մետաղներից պատրաստված իրերի մանրածախ առուվաճառքի թույլտվության համար,For the permit for retail trade in articles made of precious metals,За разрешение на розничную торговлю изделиями из драгоценных металлов
+1146,revenue,1131,4,,Ավտոկայանատեղի համար,For car parking,За автостоянку
+1147,revenue,1131,4,,"Համայնքի տարածքում գտնվող խանութներում, կրպակներում տեխնիկական հեղուկների վաճառքի թույլտվության համար",For the permit to sell technical fluids in shops and kiosks in the territory of the community,За разрешение на продажу технических жидкостей в магазинах и киосках на территории общины
+1148,revenue,1131,4,,Համայնքի տարածքում հանրային սննդի կազմակերպման և իրացման թույլտվության համար,For the permit to organise and sell public catering in the territory of the community,За разрешение на организацию и реализацию общественного питания на территории общины
+1149,revenue,1131,4,,Հայաստանի Հանրապետության համայնքերի անվանումները ֆիրմային անվանումներում օգտագործելու թույլտվության համար,For the permit to use the names of communities of the Republic of Armenia in company names,За разрешение на использование названий общин Республики Армения в фирменных наименованиях
+1150,revenue,1100,2,7146,Ապրանքների մատակարարումից և ծառայությունների մատուցումից այլ պարտադիր վճարներ,Other mandatory payments from the supply of goods and provision of services,Прочие обязательные платежи от поставки товаров и оказания услуг
+1151,revenue,1150,3,,Համայնքի բյուջե վճարվող պետական տուրքեր,State duties paid to the community budget,"Государственные пошлины, уплачиваемые в бюджет общины"
+1152,revenue,1151,4,,"Քաղաքացիական կացության ակտեր գրանցելու, դրանց մասին քաղաքացիներին կրկնակի վկայականներ, քաղաքացիական կացության ակտերում կատարված գրառումներում փոփոխություններ, լրացումներ, ուղղումներ կատարելու և վերականգնման կապակցությամբ վկայականներ տալու համար","For registering civil status acts, issuing to citizens repeat certificates thereof, and issuing certificates in connection with amendments, additions and corrections to the records of civil status acts and their restoration","За регистрацию актов гражданского состояния, выдачу гражданам повторных свидетельств о них, выдачу свидетельств в связи с внесением изменений, дополнений, исправлений в записи актов гражданского состояния и их восстановлением"
+1153,revenue,1151,4,,"Նոտարական գրասենյակների կողմից նոտարական ծառայություններ կատարելու, նոտարական կարգով վավերացված փաստաթղթերի կրկնօրինակներ տալու, նշված մարմինների կողմից գործարքների նախագծեր և դիմումներ կազմելու, փաստաթղթերի պատճեներ հանելու և դրանցից քաղվածքներ տալու համար","For the performance of notarial services by notary offices, issuance of duplicates of notarised documents, drafting of transactions and applications by the said bodies, making copies of documents and issuing extracts from them","За оказание нотариальных услуг нотариальными конторами, выдачу дубликатов нотариально удостоверенных документов, составление указанными органами проектов сделок и заявлений, снятие копий с документов и выдачу выписок из них"
+1154,revenue,1150,3,,Այլ հարկերից և պարտադիր վճարներից կատարվող մասհանումներ,Deductions from other taxes and mandatory payments,Отчисления от прочих налогов и обязательных платежей
+1155,revenue,1150,3,,"Հողի հարկի և գույքահարկի գծով համայնքի բյուջե վճարումների բնագավառում բացահայտված հարկային օրենսդրության խախտումների համար հարկատուներից գանձվող տույժեր և տուգանքներ, որոնք չեն հաշվարկվում այդ հարկերի գումարների նկատմամբ","Penalties and fines collected from taxpayers for violations of tax legislation detected in the area of land tax and property tax payments to the community budget, which are not calculated on the amounts of these taxes","Пени и штрафы, взимаемые с налогоплательщиков за выявленные нарушения налогового законодательства в сфере платежей в бюджет общины по земельному налогу и налогу на имущество, которые не начисляются на суммы этих налогов"
+1160,revenue,1100,2,7161,Այլ հարկային եկամուտներ,Other tax revenues,Прочие налоговые доходы
+1161,revenue,1160,3,,Օրենքով պետական բյուջե ամրագրվող հարկերից և այլ պարտադիր վճարներից մասհանումներ համայնքների բյուջեներ,Deductions to community budgets from taxes and other mandatory payments assigned by law to the state budget,"Отчисления в бюджеты общин от налогов и других обязательных платежей, закрепляемых законом за государственным бюджетом"
+1162,revenue,1161,4,,Եկամտահարկ,Income tax,Подоходный налог
+1163,revenue,1161,4,,Շահութահարկ,Profit tax,Налог на прибыль
+1164,revenue,1161,4,,Օրենքով պետական բյուջեին ամրագրվող այլ հարկերից և պարտադիր վճարներից կատարվող մասհանումները` յուրաքանչյուր տարվա պետական բյուջեի մասին օրենքով սահմանվող չափերով,"Deductions from other taxes and mandatory payments assigned by law to the state budget, in the amounts set by the law on the state budget for each year","Отчисления от других налогов и обязательных платежей, закрепляемых законом за государственным бюджетом, в размерах, устанавливаемых законом о государственном бюджете на каждый год"
+1165,revenue,1160,3,,"Հողի հարկի և գույքահարկի գծով համայնքի բյուջե վճարումների բնագավառում բացահայտված հարկային օրենսդրության խախտումների համար հարկատուներից գանձվող տույժեր և տուգանքներ, որոնք չեն հաշվարկվում այդ հարկերի գումարների նկատմամբ","Penalties and fines collected from taxpayers for violations of tax legislation detected in the area of land tax and property tax payments to the community budget, which are not calculated on the amounts of these taxes","Пени и штрафы, взимаемые с налогоплательщиков за выявленные нарушения налогового законодательства в сфере платежей в бюджет общины по земельному налогу и налогу на имущество, которые не начисляются на суммы этих налогов"
+1200,revenue,1000,1,7300,Պաշտոնական դրամաշնորհներ,Official grants,Официальные гранты
+1210,revenue,1200,2,7311,Ընթացիկ արտաքին պաշտոնական դրամաշնորհներ` ստացված այլ պետություններից,Current external official grants received from other states,"Текущие внешние официальные гранты, полученные от других государств"
+1211,revenue,1210,3,,Համայնքի բյուջե մուտքագրվող արտաքին պաշտոնական դրամաշնորհներ` ստացված այլ պետությունների տեղական ինքնակառավարման մարմիններից ընթացիկ ծախսերի ֆինանսավորման նպատակով,"External official grants credited to the community budget, received from local self-government bodies of other states to finance current expenditures","Внешние официальные гранты, зачисляемые в бюджет общины, полученные от органов местного самоуправления других государств на финансирование текущих расходов"
+1220,revenue,1200,2,7312,Կապիտալ արտաքին պաշտոնական դրամաշնորհներ` ստացված այլ պետություններից,Capital external official grants received from other states,"Капитальные внешние официальные гранты, полученные от других государств"
+1221,revenue,1220,3,,Համայնքի բյուջե մուտքագրվող արտաքին պաշտոնական դրամաշնորհներ` ստացված այլ պետությունների տեղական ինքնակառավարման մարմիններից կապիտալ ծախսերի ֆինանսավորման նպատակով,"External official grants credited to the community budget, received from local self-government bodies of other states to finance capital expenditures","Внешние официальные гранты, зачисляемые в бюджет общины, полученные от органов местного самоуправления других государств на финансирование капитальных расходов"
+1230,revenue,1200,2,7321,Ընթացիկ արտաքին պաշտոնական դրամաշնորհներ` ստացված միջազգային կազմակերպություններից,Current external official grants received from international organisations,"Текущие внешние официальные гранты, полученные от международных организаций"
+1231,revenue,1230,3,,Համայնքի բյուջե մուտքագրվող արտաքին պաշտոնական դրամաշնորհներ` ստացված միջազգային կազմակերպություններից ընթացիկ ծախսերի ֆինանսավորման նպատակով,"External official grants credited to the community budget, received from international organisations to finance current expenditures","Внешние официальные гранты, зачисляемые в бюджет общины, полученные от международных организаций на финансирование текущих расходов"
+1240,revenue,1200,2,7322,Կապիտալ արտաքին պաշտոնական դրամաշնորհներ` ստացված միջազգային կազմակերպություններից,Capital external official grants received from international organisations,"Капитальные внешние официальные гранты, полученные от международных организаций"
+1241,revenue,1240,3,,Համայնքի բյուջե մուտքագրվող արտաքին պաշտոնական դրամաշնորհներ` ստացված միջազգային կազմակերպություններից կապիտալ ծախսերի ֆինանսավորման նպատակով,"External official grants credited to the community budget, received from international organisations to finance capital expenditures","Внешние официальные гранты, зачисляемые в бюджет общины, полученные от международных организаций на финансирование капитальных расходов"
+1250,revenue,1200,2,7331,Ընթացիկ ներքին պաշտոնական դրամաշնորհներ` ստացված կառավարման այլ մակարդակներից,Current domestic official grants received from other levels of government,"Текущие внутренние официальные гранты, полученные от других уровней управления"
+1251,revenue,1250,3,,Պետական բյուջեից ֆինանսական համահարթեցման սկզբունքով տրամադրվող դոտացիաներ,Subsidies (dotations) from the state budget on the principle of financial equalisation,"Дотации из государственного бюджета, предоставляемые по принципу финансового выравнивания"
+1252,revenue,1250,3,,Պետական բյուջեից տրամադրվող այլ դոտացիաներ,Other subsidies (dotations) from the state budget,Прочие дотации из государственного бюджета
+1254,revenue,1250,3,,Պետական բյուջեից տրամադրվող այլ դոտացիաներ,Other subsidies (dotations) from the state budget,Прочие дотации из государственного бюджета
+1255,revenue,1254,4,,Համայնքի բյուջեի եկամուտները նվազեցնող` ՀՀ օրենքների կիրարկման արդյունքում համայնքի բյուջեի եկամուտների կորուստների պետության կողմից փոխհատուցվող գումարներ,Amounts compensated by the state for losses of community budget revenues resulting from the application of RA laws reducing community budget revenues,"Суммы, возмещаемые государством за потери доходов бюджета общины в результате применения законов РА, уменьшающих доходы бюджета общины"
+1256,revenue,1254,4,,Պետական բյուջեից համայնքի վարչական բյուջեին տրամադրվող այլ դոտացիաներ,Other subsidies (dotations) from the state budget to the administrative budget of the community,Прочие дотации из государственного бюджета в административный бюджет общины
+1257,revenue,1250,3,,Պետական բյուջեից համայնքի վարչական բյուջեին տրամադրվող նպատակային հատկացումներ (սուբվենցիաներ),Targeted allocations (subventions) from the state budget to the administrative budget of the community,Целевые ассигнования (субвенции) из государственного бюджета в административный бюджет общины
+1258,revenue,1250,3,,Այլ համայնքների բյուջեներից ընթացիկ ծախսերի ֆինանսավորման նպատակով ստացվող պաշտոնական դրամաշնորհներ,Official grants received from the budgets of other communities to finance current expenditures,"Официальные гранты, получаемые из бюджетов других общин на финансирование текущих расходов"
+1259,revenue,1250,3,,Երևան քաղաքի համաքաղաքային նշանակության ծախսերի ֆինանսավորման նպատակով ձևավորված միջոցներից,Funds formed to finance city-wide expenditures of Yerevan,"Средства, сформированные для финансирования расходов общегородского значения города Еревана"
+1260,revenue,1200,2,7332,Կապիտալ ներքին պաշտոնական դրամաշնորհներ` ստացված կառավարման այլ մակարդակներից,Capital domestic official grants received from other levels of government,"Капитальные внутренние официальные гранты, полученные от других уровней управления"
+1261,revenue,1260,3,,Պետական բյուջեից կապիտալ ծախսերի ֆինանսավորման նպատակային հատկացումներ (սուբվենցիաներ),Targeted allocations (subventions) from the state budget for financing capital expenditures,Целевые ассигнования (субвенции) из государственного бюджета на финансирование капитальных расходов
+1262,revenue,1260,3,,Այլ համայնքներից կապիտալ ծախսերի ֆինանսավորման նպատակով ստացվող պաշտոնական դրամաշնորհներ,Official grants received from other communities to finance capital expenditures,"Официальные гранты, получаемые от других общин на финансирование капитальных расходов"
+1263,revenue,1260,3,,Երևան քաղաքի համաքաղաքային նշանակության ծախսերի ֆինանսավորման նպատակով ձևավորված միջոցներից,Funds formed to finance city-wide expenditures of Yerevan (capital),"Средства, сформированные для финансирования расходов общегородского значения города Еревана (капитальные)"
+1300,revenue,1000,1,7400,Այլ եկամուտներ,Other revenues,Прочие доходы
+1310,revenue,1300,2,7411,Տոկոսներ,Interest,Проценты
+1311,revenue,1310,3,,Բանկերում համայնքի բյուջեի ժամանակավոր ազատ միջոցների տեղաբաշխումից և դեպոզիտներից ստացված տոկոսավճարներ,Interest received on deposits and on temporarily free funds of the community budget placed with banks,"Проценты, полученные от размещения временно свободных средств бюджета общины в банках и от депозитов"
+1320,revenue,1300,2,7412,Շահաբաժիններ,Dividends,Дивиденды
+1321,revenue,1320,3,,Բաժնետիրական ընկերություններում համայնքի մասնակցության դիմաց համայնքի բյուջե մուտքագրվող շահաբաժիններ,Deductions to the community budget for the community's participation in joint-stock companies (dividends…,Отчисления в бюджет общины за участие общины в акционерных обществах (дивиденды…
+1330,revenue,1300,2,7415,Գույքի վարձակալությունից եկամուտներ,Revenues from the rental of property,Доходы от аренды имущества
+1331,revenue,1330,3,,Համայնքի սեփականություն համարվող հողերի վարձավճարներ,Rental payments for community-owned land,"Арендная плата за земли, находящиеся в собственности общины"
+1332,revenue,1330,3,,Համայնքի վարչական տարածքում գտնվող պետական սեփականություն համարվող հողերի վարձավճարներ,Rental payments for the lease of state-owned land located in the administrative territory of the community,"Арендная плата за аренду земель, находящихся в государственной собственности, расположенных на административной территории общины"
+1333,revenue,1330,3,,Համայնքի վարչական տարածքում գտնվող պետության և համայնքի սեփականությանը պատկանող հողամասերի կառուցապատման իրավունքի դիմաց գանձվող վարձավճարներ,Rental payments charged for the development right on land plots owned by the state and the community located in the administrative territory of the community,"Арендная плата, взимаемая за право застройки земельных участков, принадлежащих государству и общине, расположенных на административной территории общины"
+1334,revenue,1330,3,,Այլ գույքի վարձակալությունից մուտքեր,Receipts from the rental of other property,Поступления от аренды прочего имущества
+1340,revenue,1300,2,7421,Համայնքի բյուջեի եկամուտներ ապրանքների մատակարարումից և ծառայությունների մատուցումից,Community budget revenues from the supply of goods and provision of services,Доходы бюджета общины от поставки товаров и оказания услуг
+1341,revenue,1340,3,,"Համայնքի սեփականություն հանդիսացող, այդ թվում տիրազուրկ, համայնքին որպես սեփականություն անցած ապրանքների վաճառքից մուտքեր","Receipts from the sale of goods owned by the community, including ownerless goods that passed into community ownership","Поступления от продажи товаров, являющихся собственностью общины, в том числе бесхозяйных, перешедших в собственность общины"
+1342,revenue,1340,3,,Պետության կողմից տեղական ինքնակառավարման մարմիններին պատվիրակված լիազորությունների իրականացման ծախսերի ֆինանսավորման համար պետական բյուջեից ստացվող միջոցներ,Funds received from the state budget to finance the expenditures on exercising the powers delegated by the state to local self-government bodies,"Средства, получаемые из государственного бюджета на финансирование расходов на осуществление полномочий, делегированных государством органам местного самоуправления"
+1343,revenue,1340,3,,Օրենքով սահմանված դեպքերում համայնքային հիմնարկների կողմից առանց տեղական տուրքի գանձման մատուցվող ծառայությունների կամ կատարվող գործողությունների դիմաց ստացվող (գանձվող) այլ վճարներ,Other payments received (charged) in cases established by law for services provided or actions performed by community institutions without levying a local duty,"Прочие платежи, получаемые (взимаемые) в случаях, установленных законом, за услуги, оказываемые или действия, совершаемые общинными учреждениями без взимания местной пошлины"
+1350,revenue,1300,2,7422,Վարչական գանձումներ,Administrative fees,Административные сборы
+1351,revenue,1350,3,,Տեղական վճարներ,Local fees,Местные сборы
+1352,revenue,1350,3,,"Համայնքի վարչական տարածքում ինքնակամ կառուցված շենքերի, շինությունների օրինականացման համար վճարներ",Fees for the legalisation of unauthorised buildings and structures in the administrative territory of the community,Платежи за легализацию самовольно построенных зданий и сооружений на административной территории общины
+1360,revenue,1300,2,7431,"Մուտքեր տույժերից, տուգանքներից",Receipts from penalties and fines,Поступления от пеней и штрафов
+1361,revenue,1360,3,,Վարչական իրավախախտումների համար տեղական ինքնակառավարման մարմինների կողմից պատասխանատվության միջոցների կիրառումից եկամուտներ,Revenues from the application of liability measures by local self-government bodies for administrative offences,Доходы от применения органами местного самоуправления мер ответственности за административные правонарушения
+1362,revenue,1360,3,,Մուտքեր համայնքի բյուջեի նկատմամբ ստանձնած պայմանագրային պարտավորությունների չկատարման դիմաց գանձվող գծով տույժերից,Receipts from penalties charged for non-fulfilment of contractual obligations assumed towards the community budget,"Поступления от пеней, взимаемых за невыполнение принятых договорных обязательств перед бюджетом общины"
+1370,revenue,1300,2,7441,Ընթացիկ ոչ պաշտոնական դրամաշնորհներ,Current unofficial grants,Текущие неофициальные гранты
+1371,revenue,1370,3,,"Ֆիզիկական անձանց և կազմակերպությունների նվիրաբերությունից համայնքին, վերջինիս ենթակա բյուջետային հիմնարկների տնօրինմանն անցած գույքի (հիմնական միջոց կամ ոչ նյութական ակտիվ չհանդիսացող) իրացումից և դրամական միջոցներից ընթացիկ ծախսերի ֆինանսավորման համար համայնքի բյուջե ստացված մուտքեր` տրամադրված արտաքին աղբյուրներից","Receipts to the community budget for financing current expenditures from the sale of property (other than fixed assets or intangible assets) and from cash transferred by donation from individuals and organisations to the community and to the budgetary institutions subordinate to it, provided from external sources","Поступления в бюджет общины для финансирования текущих расходов от реализации имущества (не являющегося основным средством или нематериальным активом) и от денежных средств, перешедших в результате пожертвований физических лиц и организаций в распоряжение общины и подведомственных ей бюджетных учреждений, предоставленные из внешних источников"
+1372,revenue,1370,3,,"Ֆիզիկական անձանց և կազմակերպությունների նվիրաբերությունից համայնքին, վերջինիս ենթակա բյուջետային հիմնարկների տնօրինմանն անցած գույքի (հիմնական միջոց կամ ոչ նյութական ակտիվ չհանդիսացող) իրացումից և դրամական միջոցներից ընթացիկ ծախսերի ֆինանսավորման համար համայնքի բյուջե ստացված մուտքեր` տրամադրված ներքին աղբյուրներից","Receipts to the community budget for financing current expenditures from the sale of property (other than fixed assets or intangible assets) and from cash transferred by donation from individuals and organisations to the community and to the budgetary institutions subordinate to it, provided from domestic sources","Поступления в бюджет общины для финансирования текущих расходов от реализации имущества (не являющегося основным средством или нематериальным активом) и от денежных средств, перешедших в результате пожертвований физических лиц и организаций в распоряжение общины и подведомственных ей бюджетных учреждений, предоставленные из внутренних источников"
+1380,revenue,1300,2,7442,Կապիտալ ոչ պաշտոնական դրամաշնորհներ,Capital unofficial grants,Капитальные неофициальные гранты
+1381,revenue,1380,3,,"Նվիրատվության, ժառանգության իրավունքով ֆիզիկական անձանցից և կազմակերպություններից համայնքին, վերջինիս ենթակա բյուջետային հիմնարկների տնօրինմանն անցած գույքի (հիմնական միջոց կամ ոչ նյութական ակտիվ չհանդիսացող) իրացումից և դրամական միջոցներից կապիտալ ծախսերի ֆինանսավորման համար համայնքի բյուջե ստացված մուտքեր` տրամադրված արտաքին աղբյուրներից","Receipts to the community budget for financing capital expenditures from the sale of property (other than fixed assets or intangible assets) and from cash transferred by donation or inheritance from individuals and organisations to the community and to the budgetary institutions subordinate to it, provided from external sources","Поступления в бюджет общины для финансирования капитальных расходов от реализации имущества (не являющегося основным средством или нематериальным активом) и от денежных средств, перешедших по праву дарения, наследования от физических лиц и организаций в распоряжение общины и подведомственных ей бюджетных учреждений, предоставленные из внешних источников"
+1382,revenue,1380,3,,"Նվիրատվության, ժառանգության իրավունքով ֆիզիկական անձանցից և կազմակերպություններից համայնքին, վերջինիս ենթակա բյուջետային հիմնարկների տնօրինմանն անցած գույքի (հիմնական միջոց կամ ոչ նյութական ակտիվ չհանդիսացող) իրացումից և դրամական միջոցներից կապիտալ ծախսերի իրականացման համար համայնքի բյուջե ստացված մուտքեր` տրամադրված ներքին աղբյուրներից","Receipts to the community budget for carrying out capital expenditures from the sale of property (other than fixed assets or intangible assets) and from cash transferred by donation or inheritance from individuals and organisations to the community and to the budgetary institutions subordinate to it, provided from domestic sources","Поступления в бюджет общины для осуществления капитальных расходов от реализации имущества (не являющегося основным средством или нематериальным активом) и от денежных средств, перешедших по праву дарения, наследования от физических лиц и организаций в распоряжение общины и подведомственных ей бюджетных учреждений, предоставленные из внутренних источников"
+1390,revenue,1300,2,7451,Այլ եկամուտներ,Other revenues,Прочие доходы
+1391,revenue,1390,3,,Համայնքի գույքին պատճառած վնասների փոխհատուցումից մուտքեր,Receipts from compensation for damage caused to community property,"Поступления от возмещения ущерба, причиненного имуществу общины"
+1392,revenue,1390,3,,Վարչական բյուջեի պահուստային ֆոնդից ֆոնդային բյուջե կատարվող հատկացումներից մուտքեր,Receipts from allocations from the reserve fund of the administrative budget to the fund budget,Поступления от отчислений из резервного фонда административного бюджета в фондовый бюджет
+1393,revenue,1390,3,,Օրենքով և իրավական այլ ակտերով սահմանված՝ համայնքի բյուջե մուտքագրման ենթակա այլ եկամուտներ,Other revenues to be credited to the community budget as established by law and other legal acts,"Прочие доходы, подлежащие зачислению в бюджет общины в соответствии с законом и иными правовыми актами"
+2000,functional,,0,,Ընդամենը ծախսեր,Total expenditures,Всего расходов
+2100,functional,2000,1,,Ընդհանուր բնույթի հանրային ծառայություններ,General public services,Общегосударственные услуги
+2110,functional,2100,2,,"Օրենսդիր և գործադիր մարմիններ, պետական կառավարում, ‎ֆինանսական և հարկաբյուջետային հարաբերություններ, արտաքին հարաբերություններ","Legislative and executive bodies, public administration, financial and fiscal affairs, external affairs","Законодательные и исполнительные органы, государственное управление, финансовые и налогово-бюджетные отношения, внешние отношения"
+2111,functional,2110,3,,"Օրենսդիր և գործադիր մարմիններ,պետական կառավարում","Legislative and executive bodies, public administration","Законодательные и исполнительные органы, государственное управление"
+2112,functional,2110,3,,Ֆինանսական և հարկաբյուջետային հարաբերություններ,Financial and fiscal affairs,Финансовые и налогово-бюджетные отношения
+2113,functional,2110,3,,Արտաքին հարաբերություններ,Foreign affairs,Внешние отношения
+2120,functional,2100,2,,Արտաքին տնտեսական օգնություն,Foreign economic aid,Внешняя экономическая помощь
+2121,functional,2120,3,,Արտաքին տնտեսական աջակցություն,Foreign economic assistance,Внешняя экономическая поддержка
+2122,functional,2120,3,,Միջազգային կազմակերպությունների միջոցով տրամադրվող տնտեսական օգնություն,Economic aid routed through international organisations,"Экономическая помощь, предоставляемая через международные организации"
+2130,functional,2100,2,,Ընդհանուր բնույթի ծառայություններ,General services,Услуги общего характера
+2131,functional,2130,3,,Աշխատակազմի /կադրերի/ գծով ընդհանուր բնույթի ծառայություններ,General personnel services,Общие услуги по персоналу (кадрам)
+2132,functional,2130,3,,Ծրագրման և վիճակագրական ընդհանուր ծառայություններ,General planning and statistical services,Общие услуги по планированию и статистике
+2133,functional,2130,3,,Ընդհանուր բնույթի այլ ծառայություններ,Other general services,Прочие услуги общего характера
+2140,functional,2100,2,,Ընդհանուր բնույթի հետազոտական աշխատանք,General research,Фундаментальные научные исследования
+2141,functional,2140,3,,Ընդհանուր բնույթի հետազոտական աշխատանք,General research,Фундаментальные научные исследования
+2150,functional,2100,2,,Ընդհանուր բնույթի հանրային ծառայությունների գծով հետազոտական և նախագծային աշխատանքներ,Research and development in general public services,Научно-исследовательские и опытно-конструкторские работы в области общегосударственных услуг
+2151,functional,2150,3,,Ընդհանուր բնույթի հանրային ծառայությունների գծով հետազոտական և նախագծային աշխատանքներ,Research and development in general public services,Научно-исследовательские и опытно-конструкторские работы в области общегосударственных услуг
+2160,functional,2100,2,,Ընդհանուր բնույթի հանրային ծառայություններ (այլ դասերին չպատկանող),General public services (not elsewhere classified),Общегосударственные услуги (не отнесенные к другим категориям)
+2161,functional,2160,3,,Ընդհանուր բնույթի հանրային ծառայություններ (այլ դասերին չպատկանող),General public services (not elsewhere classified),Общегосударственные услуги (не отнесенные к другим категориям)
+2170,functional,2100,2,,Պետական պարտքի գծով գործառնություններ,Public debt transactions,Операции по государственному долгу
+2171,functional,2170,3,,Պետական պարտքի գծով գործառնություններ,Public debt transactions,Операции по государственному долгу
+2180,functional,2100,2,,Կառավարության տարբեր մակարդակների միջև իրականացվող ընդհանուր բնույթի տրանսֆերտներ,General transfers between different levels of government,Трансферты общего характера между различными уровнями управления
+2181,functional,2180,3,,Կառավարության տարբեր մակարդակների միջև իրականացվող ընդհանուր բնույթի տրանսֆերտներ,General transfers between different levels of government,Трансферты общего характера между различными уровнями управления
+2182,functional,2180,3,,Դրամաշնորհներ ՀՀ պետական բյուջեին,…grants to the state budget of the RA,…гранты государственному бюджету РА
+2183,functional,2180,3,,Դրամաշնորհներ ՀՀ այլ համայնքերի բյուջեներին,…grants to the budgets of other communities of the RA,…гранты бюджетам других общин РА
+2184,functional,2180,3,,Երևանի համաքաղաքային ծախսերի ֆինանսավորման համար,For financing the city-wide expenditures of Yerevan,На финансирование общегородских расходов Еревана
+2200,functional,2000,1,,Պաշտպանություն,Defence,Оборона
+2210,functional,2200,2,,Ռազմական պաշտպանություն,Military defence,Военная оборона
+2211,functional,2210,3,,Ռազմական պաշտպանություն,Military defence,Военная оборона
+2220,functional,2200,2,,Քաղաքացիական պաշտպանություն,Civil defence,Гражданская оборона
+2221,functional,2220,3,,Քաղաքացիական պաշտպանություն,Civil defence,Гражданская оборона
+2230,functional,2200,2,,Արտաքին ռազմական օգնություն,Foreign military aid,Внешняя военная помощь
+2231,functional,2230,3,,Արտաքին ռազմական օգնություն,Foreign military aid,Внешняя военная помощь
+2240,functional,2200,2,,Հետազոտական և նախագծային աշխատանքներ պաշտպանության ոլորտում,Research and development in defence,Научно-исследовательские и опытно-конструкторские работы в области обороны
+2241,functional,2240,3,,Հետազոտական և նախագծային աշխատանքներ պաշտպանության ոլորտում,Research and development in defence,Научно-исследовательские и опытно-конструкторские работы в области обороны
+2250,functional,2200,2,,Պաշտպանություն (այլ դասերին չպատկանող),Defence (not elsewhere classified),Оборона (не отнесенные к другим категориям)
+2251,functional,2250,3,,Պաշտպանություն (այլ դասերին չպատկանող),Defence (not elsewhere classified),Оборона (не отнесенные к другим категориям)
+2300,functional,2000,1,,"Հասարակական կարգ, անվտանգություն և դատական գործունեություն","Public order, safety and judicial activity","Общественный порядок, безопасность и судебная деятельность"
+2310,functional,2300,2,,Հասարակական կարգ և անվտանգություն,Public order and safety,Общественный порядок и безопасность
+2311,functional,2310,3,,Ոստիկանություն,Police,Полиция
+2312,functional,2310,3,,Ազգային անվտանգություն,National security,Национальная безопасность
+2313,functional,2310,3,,Պետական պահպանություն,State protection,Государственная охрана
+2320,functional,2300,2,,Փրկարար ծառայություն,Rescue service,Спасательная служба
+2321,functional,2320,3,,Փրկարար ծառայություն,Rescue service,Спасательная служба
+2330,functional,2300,2,,Դատական գործունեություն և իրավական պաշտպանություն,Judicial activity and legal protection,Судебная деятельность и правовая защита
+2331,functional,2330,3,,Դատարաններ,Courts,Суды
+2332,functional,2330,3,,Իրավական պաշտպանություն,Legal protection,Правовая защита
+2340,functional,2300,2,,Դատախազություն,Prosecutor's Office,Прокуратура
+2341,functional,2340,3,,Դատախազություն,Prosecutor's Office,Прокуратура
+2350,functional,2300,2,,Կալանավայրեր,Detention facilities,Места лишения свободы
+2351,functional,2350,3,,Կալանավայրեր,Detention facilities,Места лишения свободы
+2360,functional,2300,2,,Հետազոտական ու նախագծային աշխատանքներ հասարակական կարգի և անվտանգության ոլորտում,Research and development in public order and safety,Научно-исследовательские и опытно-конструкторские работы в области общественного порядка и безопасности
+2361,functional,2360,3,,Հետազոտական ու նախագծային աշխատանքներ հասարակական կարգի և անվտանգության ոլորտում,Research and development in public order and safety,Научно-исследовательские и опытно-конструкторские работы в области общественного порядка и безопасности
+2370,functional,2300,2,,Հասարակական կարգ և անվտանգություն (այլ դասերին չպատկանող),Public order and safety (not elsewhere classified),Общественный порядок и безопасность (не отнесенные к другим категориям)
+2371,functional,2370,3,,Հասարակական կարգ և անվտանգություն (այլ դասերին չպատկանող),Public order and safety (not elsewhere classified),Общественный порядок и безопасность (не отнесенные к другим категориям)
+2400,functional,2000,1,,Տնտեսական հարաբերություններ,Economic affairs,Экономические отношения
+2410,functional,2400,2,,"Ընդհանուր բնույթի տնտեսական, առևտրային և աշխատանքի գծով հարաբերություններ","General economic, commercial and labour affairs","Общие экономические, торговые и трудовые отношения"
+2411,functional,2410,3,,Ընդհանուր բնույթի տնտեսական և առևտրային հարաբերություններ,General economic and commercial affairs,Общие экономические и торговые отношения
+2412,functional,2410,3,,Աշխատանքի հետ կապված ընդհանուր բնույթի հարաբերություններ,General labour affairs,Общие вопросы труда
+2420,functional,2400,2,,"Գյուղատնտեսություն, անտառային տնտեսություն, ձկնորսություն և որսորդություն","Agriculture, forestry, fishing and hunting","Сельское хозяйство, лесное хозяйство, рыболовство и охота"
+2421,functional,2420,3,,Գյուղատնտեսություն,Agriculture,Сельское хозяйство
+2422,functional,2420,3,,Անտառային տնտեսություն,Forestry,Лесное хозяйство
+2423,functional,2420,3,,Ձկնորսություն և որսորդություն,Fishing and hunting,Рыболовство и охота
+2424,functional,2420,3,,Ոռոգում,Irrigation,Орошение
+2430,functional,2400,2,,Վառելիք և էներգետիկա,Fuel and energy,Топливо и энергетика
+2431,functional,2430,3,,Քարածուխ և այլ կարծր բնական վառելիք,Coal and other solid mineral fuels,Каменный уголь и прочее твердое природное топливо
+2432,functional,2430,3,,Նավթամթերք և բնական գազ,Petroleum and natural gas,Нефтепродукты и природный газ
+2433,functional,2430,3,,Միջուկային վառելիք,Nuclear fuel,Ядерное топливо
+2434,functional,2430,3,,Վառելիքի այլ տեսակներ,Other fuels,Прочие виды топлива
+2435,functional,2430,3,,Էլեկտրաէներգիա,Electricity,Электроэнергия
+2436,functional,2430,3,,Ոչ էլեկտրական էներգիա,Non-electric energy,Неэлектрическая энергия
+2440,functional,2400,2,,"Լեռնաարդյունահանում, արդյունաբերություն և շինարարություն","Mining, manufacturing and construction","Горнодобывающая промышленность, обрабатывающая промышленность и строительство"
+2441,functional,2440,3,,"Հանքային ռեսուրսների արդյունահանում, բացառությամբ բնական վառելիքի",Extraction of mineral resources other than mineral fuels,"Добыча полезных ископаемых, кроме минерального топлива"
+2442,functional,2440,3,,Արդյունաբերություն,Manufacturing,Обрабатывающая промышленность
+2443,functional,2440,3,,Շինարարություն,Construction,Строительство
+2450,functional,2400,2,,Տրանսպորտ,Transport,Транспорт
+2451,functional,2450,3,,Ճանապարհային տրանսպորտ,Road transport,Автомобильный транспорт
+2452,functional,2450,3,,Ջրային տրանսպորտ,Water transport,Водный транспорт
+2453,functional,2450,3,,Երկաթուղային տրանսպորտ,Railway transport,Железнодорожный транспорт
+2454,functional,2450,3,,Օդային տրանսպորտ,Air transport,Воздушный транспорт
+2455,functional,2450,3,,Խողովակաշարային և այլ տրանսպորտ,Pipeline and other transport,Трубопроводный и прочий транспорт
+2460,functional,2400,2,,Կապ,Communication,Связь
+2461,functional,2460,3,,Կապ,Communication,Связь
+2470,functional,2400,2,,Այլ բնագավառներ,Other fields,Прочие сферы
+2471,functional,2470,3,,"Մեծածախ և մանրածախ առևտուր, ապրանքների պահպանում և պահեստավորում","Wholesale and retail trade, storage and warehousing of goods","Оптовая и розничная торговля, хранение и складирование товаров"
+2472,functional,2470,3,,Հյուրանոցներ և հասարակական սննդի օբյեկտներ,Hotels and restaurants,Гостиницы и предприятия общественного питания
+2473,functional,2470,3,,Զբոսաշրջություն,Tourism,Туризм
+2474,functional,2470,3,,Զարգացման բազմանպատակ ծրագրեր,Multi-purpose development projects,Многоцелевые проекты развития
+2480,functional,2400,2,,Տնտեսական հարաբերությունների գծով հետազոտական և նախագծային աշխատանքներ,Research and development in economic affairs,Научно-исследовательские и опытно-конструкторские работы в области экономических отношений
+2481,functional,2480,3,,"Ընդհանուր բնույթի տնտեսական, առևտրային և աշխատանքի հարցերի գծով հետազոտական և նախագծային աշխատանքներ","Research and development in general economic, commercial and labour affairs","Научно-исследовательские и опытно-конструкторские работы по общим экономическим, торговым и трудовым вопросам"
+2482,functional,2480,3,,"Գյուղատնտեսության, անտառային տնտեսության, ձկնորսության և որսորդության գծով հետազոտական և նախագծային աշխատանքներ","Research and development in agriculture, forestry, fishing and hunting","Научно-исследовательские и опытно-конструкторские работы в области сельского хозяйства, лесного хозяйства, рыболовства и охоты"
+2483,functional,2480,3,,Վառելիքի և էներգետիկայի գծով հետազոտական և նախագծային աշխատանքներ,Research and development in fuel and energy,Научно-исследовательские и опытно-конструкторские работы в области топлива и энергетики
+2484,functional,2480,3,,"Լեռնաարդյունահանման, արդյունաբերության և շինարարության գծով հետազոտական և նախագծային աշխատանքներ","Research and development in mining, manufacturing and construction","Научно-исследовательские и опытно-конструкторские работы в области горнодобывающей промышленности, обрабатывающей промышленности и строительства"
+2485,functional,2480,3,,Տրանսպորտի գծով հետազոտական և նախագծային աշխատանքներ,Research and development in transport,Научно-исследовательские и опытно-конструкторские работы в области транспорта
+2486,functional,2480,3,,Կապի գծով հետազոտական և նախագծային աշխատանքներ,Research and development in communication,Научно-исследовательские и опытно-конструкторские работы в области связи
+2487,functional,2480,3,,Այլ բնագավառների գծով հետազոտական և նախագծային աշխատանքներ,Research and development in other fields,Научно-исследовательские и опытно-конструкторские работы в прочих сферах
+2490,functional,2400,2,,Տնտեսական հարաբերություններ (այլ դասերին չպատկանող),Economic affairs (not elsewhere classified),Экономические отношения (не отнесенные к другим категориям)
+2491,functional,2490,3,,Տնտեսական հարաբերություններ (այլ դասերին չպատկանող),Economic affairs (not elsewhere classified),Экономические отношения (не отнесенные к другим категориям)
+2500,functional,2000,1,,Շրջակա միջավայրի պաշտպանություն,Environmental protection,Охрана окружающей среды
+2510,functional,2500,2,,Աղբահանում,Waste collection,Сбор и вывоз мусора
+2511,functional,2510,3,,Աղբահանում,Waste collection,Сбор и вывоз мусора
+2520,functional,2500,2,,Կեղտաջրերի հեռացում,Waste water management,Удаление сточных вод
+2521,functional,2520,3,,Կեղտաջրերի հեռացում,Waste water management,Удаление сточных вод
+2530,functional,2500,2,,Շրջակա միջավայրի աղտոտման դեմ պայքար,Pollution abatement,Борьба с загрязнением окружающей среды
+2531,functional,2530,3,,Շրջակա միջավայրի աղտոտման դեմ պայքար,Pollution abatement,Борьба с загрязнением окружающей среды
+2540,functional,2500,2,,Կենսաբազմազանության և բնության պաշտպանություն,Protection of biodiversity and landscape,Защита биоразнообразия и ландшафтов
+2541,functional,2540,3,,Կենսաբազմազանության և բնության պաշտպանություն,Protection of biodiversity and landscape,Защита биоразнообразия и ландшафтов
+2550,functional,2500,2,,Շրջակա միջավայրի պաշտպանության գծով հետազոտական և նախագծային աշխատանքներ,Research and development in environmental protection,Научно-исследовательские и опытно-конструкторские работы в области охраны окружающей среды
+2551,functional,2550,3,,Շրջակա միջավայրի պաշտպանության գծով հետազոտական և նախագծային աշխատանքներ,Research and development in environmental protection,Научно-исследовательские и опытно-конструкторские работы в области охраны окружающей среды
+2560,functional,2500,2,,Շրջակա միջավայրի պաշտպանություն (այլ դասերին չպատկանող),Environmental protection (not elsewhere classified),Охрана окружающей среды (не отнесенные к другим категориям)
+2561,functional,2560,3,,Շրջակա միջավայրի պաշտպանություն (այլ դասերին չպատկանող),Environmental protection (not elsewhere classified),Охрана окружающей среды (не отнесенные к другим категориям)
+2600,functional,2000,1,,Բնակարանային շինարարություն և կոմունալ ծառայություն,Housing construction and community amenities,Жилищное строительство и коммунальные услуги
+2610,functional,2600,2,,Բնակարանային շինարարություն,Housing construction,Жилищное строительство
+2611,functional,2610,3,,Բնակարանային շինարարություն,Housing construction,Жилищное строительство
+2620,functional,2600,2,,Համայնքային զարգացում,Community development,Развитие общин
+2621,functional,2620,3,,Համայնքային զարգացում,Community development,Развитие общин
+2630,functional,2600,2,,Ջրամատակարարում,Water supply,Водоснабжение
+2631,functional,2630,3,,Ջրամատակարարում,Water supply,Водоснабжение
+2640,functional,2600,2,,Փողոցների լուսավորում,Street lighting,Уличное освещение
+2641,functional,2640,3,,Փողոցների լուսավորում,Street lighting,Уличное освещение
+2650,functional,2600,2,,Բնակարանային շինարարության և կոմունալ ծառայությունների գծով հետազոտական և նախագծային աշխատանքներ,Research and development in housing construction and community amenities,Научно-исследовательские и опытно-конструкторские работы в области жилищного строительства и коммунальных услуг
+2651,functional,2650,3,,Բնակարանային շինարարության և կոմունալ ծառայությունների գծով հետազոտական և նախագծային աշխատանքներ,Research and development in housing construction and community amenities,Научно-исследовательские и опытно-конструкторские работы в области жилищного строительства и коммунальных услуг
+2660,functional,2600,2,,Բնակարանային շինարարության և կոմունալ ծառայություններ (այլ դասերին չպատկանող),Housing construction and community amenities (not elsewhere classified),Жилищное строительство и коммунальные услуги (не отнесенные к другим категориям)
+2661,functional,2660,3,,Բնակարանային շինարարության և կոմունալ ծառայություններ (այլ դասերին չպատկանող),Housing construction and community amenities (not elsewhere classified),Жилищное строительство и коммунальные услуги (не отнесенные к другим категориям)
+2700,functional,2000,1,,Առողջապահություն,Health,Здравоохранение
+2710,functional,2700,2,,"Բժշկական ապրանքներ, սարքեր և սարքավորումներ","Medical products, appliances and equipment","Медицинские товары, приборы и оборудование"
+2711,functional,2710,3,,Դեղագործական ապրանքներ,Pharmaceutical products,Фармацевтические товары
+2712,functional,2710,3,,Այլ բժշկական ապրանքներ,Other medical products,Прочие медицинские товары
+2713,functional,2710,3,,Բժշկական սարքեր և սարքավորումներ,Medical appliances and equipment,Медицинские приборы и оборудование
+2720,functional,2700,2,,Արտահիվանդանոցային ծառայություններ,Outpatient services,Амбулаторные услуги
+2721,functional,2720,3,,Ընդհանուր բնույթի բժշկական ծառայություններ,General medical services,Общие медицинские услуги
+2722,functional,2720,3,,Մասնագիտացված բժշկական ծառայություններ,Specialised medical services,Специализированные медицинские услуги
+2723,functional,2720,3,,Ստոմատոլոգիական ծառայություններ,Dental services,Стоматологические услуги
+2724,functional,2720,3,,Պարաբժշկական ծառայություններ,Paramedical services,Парамедицинские услуги
+2730,functional,2700,2,,Հիվանդանոցային ծառայություններ,Hospital services,Больничные услуги
+2731,functional,2730,3,,Ընդհանուր բնույթի հիվանդանոցային ծառայություններ,General hospital services,Общие больничные услуги
+2732,functional,2730,3,,Մասնագիտացված հիվանդանոցային ծառայություններ,Specialised hospital services,Специализированные больничные услуги
+2733,functional,2730,3,,"Բժշկական, մոր և մանկան կենտրոնների ծառայություններ","Medical, mother and child centre services","Услуги медицинских центров, центров матери и ребенка"
+2734,functional,2730,3,,Հիվանդի խնամքի և առողջության վերականգնման տնային ծառայություններ,Home services for patient care and rehabilitation,Услуги на дому по уходу за больными и восстановлению здоровья
+2740,functional,2700,2,,Հանրային առողջապահական ծառայություններ,Public health services,Услуги общественного здравоохранения
+2741,functional,2740,3,,Հանրային առողջապահական ծառայություններ,Public health services,Услуги общественного здравоохранения
+2750,functional,2700,2,,Առողջապահության գծով հետազոտական և նախագծային աշխատանքներ,Research and development in health,Научно-исследовательские и опытно-конструкторские работы в области здравоохранения
+2751,functional,2750,3,,Առողջապահության գծով հետազոտական և նախագծային աշխատանքներ,Research and development in health,Научно-исследовательские и опытно-конструкторские работы в области здравоохранения
+2760,functional,2700,2,,Առողջապահություն (այլ դասերին չպատկանող),Health (not elsewhere classified),Здравоохранение (не отнесенные к другим категориям)
+2761,functional,2760,3,,Առողջապահական հարակից ծառայություններ և ծրագրեր,Ancillary health services and programs,Вспомогательные услуги и программы в области здравоохранения
+2762,functional,2760,3,,Առողջապահություն (այլ դասերին չպատկանող),Health (not elsewhere classified),Здравоохранение (не отнесенные к другим категориям)
+2800,functional,2000,1,,"Հանգիստ, մշակույթ և կրոն","Recreation, culture and religion","Отдых, культура и религия"
+2810,functional,2800,2,,Հանգստի և սպորտի ծառայություններ,Recreational and sporting services,Услуги в области отдыха и спорта
+2811,functional,2810,3,,Հանգստի և սպորտի ծառայություններ,Recreational and sporting services,Услуги в области отдыха и спорта
+2820,functional,2800,2,,Մշակութային ծառայություններ,Cultural services,Услуги в области культуры
+2821,functional,2820,3,,Գրադարաններ,Libraries,Библиотеки
+2822,functional,2820,3,,Թանգարաններ և ցուցասրահներ,Museums and exhibition halls,Музеи и выставочные залы
+2823,functional,2820,3,,"Մշակույթի տներ, ակումբներ, կենտրոններ","Houses of culture, clubs, centres","Дома культуры, клубы, центры"
+2824,functional,2820,3,,Այլ մշակութային կազմակերպություններ,Other cultural organisations,Прочие культурные организации
+2825,functional,2820,3,,Արվեստ,Arts,Искусство
+2826,functional,2820,3,,Կինեմատոգրաֆիա,Cinematography,Кинематография
+2827,functional,2820,3,,Հուշարձանների և մշակույթային արժեքների վերականգնում և պահպանում,Restoration and preservation of monuments and cultural values,Восстановление и сохранение памятников и культурных ценностей
+2830,functional,2800,2,,Ռադիո և հեռուստահաղորդումների հեռարձակման և հրատարակչական ծառայություններ,Radio and television broadcasting and publishing services,Услуги радио- и телевещания и издательские услуги
+2831,functional,2830,3,,Հեռուստառադիոհաղորդումներ,Television and radio broadcasts,Телерадиопередачи
+2832,functional,2830,3,,"Հրատարակչություններ, խմբագրություններ","Publishing houses, editorial offices","Издательства, редакции"
+2833,functional,2830,3,,Տեղեկատվության ձեռքբերում,Information acquisition,Получение информации
+2840,functional,2800,2,,Կրոնական և հասարակական այլ ծառայություններ,Religious and other community services,Религиозные и прочие общественные услуги
+2841,functional,2840,3,,Երիտասարդական ծրագրեր,Youth programs,Молодежные программы
+2842,functional,2840,3,,"Քաղաքական կուսակցություններ, հասարակական կազմակերպություններ, արհմիություններ","Political parties, public organisations, trade unions","Политические партии, общественные организации, профсоюзы"
+2843,functional,2840,3,,Կրոնական և հասարակական այլ ծառայություններ,Religious and other community services,Религиозные и прочие общественные услуги
+2850,functional,2800,2,,"Հանգստի, մշակույթի և կրոնի գծով հետազոտական և նախագծային աշխատանքներ","Research and development in recreation, culture and religion","Научно-исследовательские и опытно-конструкторские работы в области отдыха, культуры и религии"
+2851,functional,2850,3,,"Հանգստի, մշակույթի և կրոնի գծով հետազոտական և նախագծային աշխատանքներ","Research and development in recreation, culture and religion","Научно-исследовательские и опытно-конструкторские работы в области отдыха, культуры и религии"
+2860,functional,2800,2,,"Հանգիստ, մշակույթ և կրոն (այլ դասերին չպատկանող)","Recreation, culture and religion (not elsewhere classified)","Отдых, культура и религия (не отнесенные к другим категориям)"
+2861,functional,2860,3,,"Հանգիստ, մշակույթ և կրոն (այլ դասերին չպատկանող)","Recreation, culture and religion (not elsewhere classified)","Отдых, культура и религия (не отнесенные к другим категориям)"
+2900,functional,2000,1,,Կրթություն,Education,Образование
+2910,functional,2900,2,,Նախադպրոցական և տարրական ընդհանուր կրթություն,Pre-primary and primary general education,Дошкольное и начальное общее образование
+2911,functional,2910,3,,Նախադպրոցական կրթություն,Preschool education,Дошкольное образование
+2912,functional,2910,3,,Տարրական ընդհանուր կրթություն,Primary general education,Начальное общее образование
+2920,functional,2900,2,,Միջնակարգ ընդհանուր կրթություն,Secondary general education,Среднее общее образование
+2921,functional,2920,3,,Հիմնական ընդհանուր կրթություն,Basic general education,Основное общее образование
+2922,functional,2920,3,,Միջնակարգ(լրիվ) ընդհանուր կրթություն,Secondary (complete) general education,Среднее (полное) общее образование
+2930,functional,2900,2,,Նախնական մասնագիտական (արհեստագործական) և միջին մասնագիտական կրթություն,Initial vocational (craft) and secondary professional education,Начальное профессиональное (ремесленное) и среднее профессиональное образование
+2931,functional,2930,3,,Նախնական մասնագիտական (արհեստագործական) կրթություն,Preliminary vocational (craft) education,Начальное профессиональное (ремесленное) образование
+2932,functional,2930,3,,Միջին մասնագիտական կրթություն,Secondary professional education,Среднее профессиональное образование
+2940,functional,2900,2,,Բարձրագույն կրթություն,Tertiary education,Высшее образование
+2941,functional,2940,3,,Բարձրագույն մասնագիտական կրթություն,Higher professional education,Высшее профессиональное образование
+2942,functional,2940,3,,Հետբուհական մասնագիտական կրթություն,Postgraduate professional education,Послевузовское профессиональное образование
+2950,functional,2900,2,,Ըստ մակարդակների չդասակարգվող կրթություն,Education not definable by level,"Образование, не подразделяемое по уровням"
+2951,functional,2950,3,,Արտադպրոցական դաստիարակություն,Out-of-school education,Внешкольное воспитание
+2952,functional,2950,3,,Լրացուցիչ կրթություն,Supplementary education,Дополнительное образование
+2960,functional,2900,2,,Կրթությանը տրամադրվող օժանդակ ծառայություններ,Subsidiary services to education,Вспомогательные услуги в сфере образования
+2961,functional,2960,3,,Կրթությանը տրամադրվող օժանդակ ծառայություններ,Subsidiary services to education,Вспомогательные услуги в сфере образования
+2970,functional,2900,2,,Կրթության ոլորտում հետազոտական և նախագծային աշխատանքներ,Research and development in education,Научно-исследовательские и опытно-конструкторские работы в области образования
+2971,functional,2970,3,,Կրթության ոլորտում հետազոտական և նախագծային աշխատանքներ,Research and development in education,Научно-исследовательские и опытно-конструкторские работы в области образования
+2980,functional,2900,2,,Կրթություն (այլ դասերին չպատկանող),Education (not elsewhere classified),Образование (не отнесенные к другим категориям)
+2981,functional,2980,3,,Կրթություն (այլ դասերին չպատկանող),Education (not elsewhere classified),Образование (не отнесенные к другим категориям)
+3000,functional,2000,1,,Սոցիալական պաշտպանություն,Social protection,Социальная защита
+3010,functional,3000,2,,Վատառողջություն և անաշխատունակություն,Sickness and incapacity for work,Болезнь и нетрудоспособность
+3011,functional,3010,3,,Վատառողջություն,Sickness,Болезнь
+3012,functional,3010,3,,Անաշխատունակություն,Incapacity for work,Нетрудоспособность
+3020,functional,3000,2,,Ծերություն,Old age,Старость
+3021,functional,3020,3,,Ծերություն,Old age,Старость
+3030,functional,3000,2,,Հարազատին կորցրած անձինք,Survivors,"Лица, потерявшие кормильца"
+3031,functional,3030,3,,Հարազատին կորցրած անձինք,Survivors,"Лица, потерявшие кормильца"
+3040,functional,3000,2,,Ընտանիքի անդամներ և զավակներ,Family and children,Семья и дети
+3041,functional,3040,3,,Ընտանիքի անդամներ և զավակներ,Family and children,Семья и дети
+3050,functional,3000,2,,Գործազրկություն,Unemployment,Безработица
+3051,functional,3050,3,,Գործազրկություն,Unemployment,Безработица
+3060,functional,3000,2,,Բնակարանային ապահովում,Housing development,Жилищное обеспечение
+3061,functional,3060,3,,Բնակարանային ապահովում,Housing development,Жилищное обеспечение
+3070,functional,3000,2,,Սոցիալական հատուկ արտոնություններ (այլ դասերին չպատկանող),Social benefits-in-kind (not elsewhere classified),Специальные социальные льготы (не отнесенные к другим категориям)
+3071,functional,3070,3,,Սոցիալական հատուկ արտոնություններ (այլ դասերին չպատկանող),Social benefits-in-kind (not elsewhere classified),Специальные социальные льготы (не отнесенные к другим категориям)
+3080,functional,3000,2,,Սոցիալական պաշտպանության ոլորտում հետազոտական և նախագծային աշխատանքներ,Research and development in social protection,Научно-исследовательские и опытно-конструкторские работы в области социальной защиты
+3081,functional,3080,3,,Սոցիալական պաշտպանության ոլորտում հետազոտական և նախագծային աշխատանքներ,Research and development in social protection,Научно-исследовательские и опытно-конструкторские работы в области социальной защиты
+3090,functional,3000,2,,Սոցիալական պաշտպանություն (այլ դասերին չպատկանող),Social protection (not elsewhere classified),Социальная защита (не отнесенные к другим категориям)
+3091,functional,3090,3,,Սոցիալական պաշտպանություն (այլ դասերին չպատկանող),Social protection (not elsewhere classified),Социальная защита (не отнесенные к другим категориям)
+3092,functional,3090,3,,Սոցիալական պաշտպանությանը տրամադրվող օժադակ ծառայություններ (այլ դասերին չպատկանող),Subsidiary services to social protection (not elsewhere classified),Вспомогательные услуги в сфере социальной защиты (не отнесенные к другим категориям)
+3100,functional,2000,1,,Հիմնական բաժիններին չդասվող պահուստային ֆոնդեր,Reserve funds not classified under the main sections,"Резервные фонды, не отнесенные к основным разделам"
+3110,functional,3100,2,,ՀՀ կառավարության և համայնքների պահուստային ֆոնդ,Reserve fund of the Government of the RA and communities,Резервный фонд Правительства РА и общин
+3112,functional,3110,3,,ՀՀ համայնքների պահուստային ֆոնդ,Reserve fund of the communities of the RA,Резервный фонд общин РА
+4000,economic,,0,,Ընդամենը ծախսեր,Total expenditures,Всего расходов
+4050,economic,4000,1,,Ընթացիկ ծախսեր,Current expenditures,Текущие расходы
+4100,economic,4050,2,,Աշխատանքի վարձատրություն,Compensation of employees,Оплата труда
+4110,economic,4100,3,,Դրամով վճարվող աշխատավարձեր և հավելավճարներ,Salaries and supplements paid in cash,Заработная плата и надбавки в денежной форме
+4111,economic,4110,4,4111,Աշխատողների աշխատավարձեր և հավելավճարներ,Employee salaries and supplements,Заработная плата и надбавки работников
+4112,economic,4110,4,4112,"Պարգևատրումներ, դրամական խրախուսումներ և հատուկ վճարներ","Awards, cash incentives and special payments","Награждения, денежные поощрения и специальные выплаты"
+4114,economic,4110,4,4115,Այլ վարձատրություններ,Other remuneration,Прочие выплаты
+4120,economic,4100,3,,Բնեղեն աշխատավարձեր և հավելավճարներ,In-kind salaries and supplements,Заработная плата и надбавки в натуральной форме
+4121,economic,4120,4,4121,Բնեղեն աշխատավարձեր և հավելավճարներ,In-kind salaries and supplements,Заработная плата и надбавки в натуральной форме
+4130,economic,4100,3,,Փաստացի սոցիալական ապահովության վճարներ,Actual social security contributions,Фактические взносы на социальное обеспечение
+4131,economic,4130,4,4131,Սոցիալական ապահովության վճարներ,Social security contributions,Взносы на социальное обеспечение
+4200,economic,4050,2,,Ծառայությունների և ապրանքների ձեռք բերում,Acquisition of services and goods,Приобретение услуг и товаров
+4210,economic,4200,3,,Շարունակական ծախսեր,Recurrent expenses,Постоянные расходы
+4211,economic,4210,4,4211,Գործառնական և բանկային ծառայությունների ծախսեր,Operational and banking service expenses,Расходы на операционные и банковские услуги
+4212,economic,4210,4,4212,Էներգետիկ ծառայություններ,Energy services,Энергетические услуги
+4213,economic,4210,4,4213,Կոմունալ ծառայություններ,Utility services,Коммунальные услуги
+4214,economic,4210,4,4214,Կապի ծառայություններ,Communication services,Услуги связи
+4215,economic,4210,4,4215,Ապահովագրական ծախսեր,Insurance expenses,Расходы на страхование
+4216,economic,4210,4,4216,Գույքի և սարքավորումների վարձակալություն,Rental of property and equipment,Аренда имущества и оборудования
+4217,economic,4210,4,4217,Արտագերատեսչական ծախսեր,Extra-departmental expenses,Вневедомственные расходы
+4220,economic,4200,3,,Գործուղումների և շրջագայությունների ծախսեր,Business trip and travel expenses,Расходы на командировки и поездки
+4221,economic,4220,4,4221,Ներքին գործուղումներ,Domestic business trips,Внутренние командировки
+4222,economic,4220,4,4222,Արտասահմանյան գործուղումների գծով ծախսեր,Expenses on business trips abroad,Расходы на зарубежные командировки
+4223,economic,4220,4,4229,Այլ տրանսպորտային ծախսեր,Other transport expenses,Прочие транспортные расходы
+4230,economic,4200,3,,Պայմանագրային այլ ծառայությունների ձեռք բերում,Acquisition of other contractual services,Приобретение прочих услуг по договорам
+4231,economic,4230,4,4231,Վարչական ծառայություններ,Administrative services,Административные услуги
+4232,economic,4230,4,4232,Համակարգչային ծառայություններ,Computer services,Компьютерные услуги
+4233,economic,4230,4,4233,Աշխատակազմի մասնագիտական զարգացման ծառայություններ,Staff professional development services,Услуги по профессиональному развитию персонала
+4234,economic,4230,4,4234,Տեղակատվական ծառայություններ,Information services,Информационные услуги
+4235,economic,4230,4,4235,Կառավարչական ծառայություններ,Management services,Управленческие услуги
+4236,economic,4230,4,4236,Կենցաղային և հանրային սննդի ծառայություններ,Household and public catering services,Бытовые услуги и услуги общественного питания
+4237,economic,4230,4,4237,Ներկայացուցչական ծախսեր,Representation expenses,Представительские расходы
+4238,economic,4230,4,4239,Ընդհանուր բնույթի այլ ծառայություններ,Other general services,Прочие услуги общего характера
+4240,economic,4200,3,,Այլ մասնագիտական ծառայությունների ձեռք բերում,Acquisition of other professional services,Приобретение прочих профессиональных услуг
+4241,economic,4240,4,4241,Մասնագիտական ծառայություններ,Professional services,Профессиональные услуги
+4250,economic,4200,3,,Ընթացիկ նորոգում և պահպանում (ծառայություններ և նյութեր),Current repair and maintenance (services and materials),Текущий ремонт и содержание (услуги и материалы)
+4251,economic,4250,4,4251,Շենքերի և կառույցների ընթացիկ նորոգում և պահպանում,Current repair and maintenance of buildings and structures,Текущий ремонт и содержание зданий и сооружений
+4252,economic,4250,4,4252,Մեքենաների և սարքավորումների ընթացիկ նորոգում և պահպանում,Current repair and maintenance of machinery and equipment,Текущий ремонт и содержание машин и оборудования
+4260,economic,4200,3,,Նյութեր,Materials,Материалы
+4261,economic,4260,4,4261,Գրասենյակային նյութեր և հագուստ,Office supplies and clothing,Канцелярские материалы и одежда
+4262,economic,4260,4,4262,Գյուղատնտեսական ապրանքներ,Agricultural goods,Сельскохозяйственные товары
+4263,economic,4260,4,4263,Վերապատրաստման և ուսուցման նյութեր (աշխատողների վերապատրաստում),Retraining and training materials (staff retraining),Материалы для переподготовки и обучения (переподготовка работников)
+4264,economic,4260,4,4264,Տրանսպորտային նյութեր,Transport materials,Транспортные материалы
+4265,economic,4260,4,4265,Շրջակա միջավայրի պաշտպանության և գիտական նյութեր,Environmental protection and scientific materials,Материалы для охраны окружающей среды и научные материалы
+4266,economic,4260,4,4266,Առողջապահական և լաբորատոր նյութեր,Health care and laboratory materials,Медицинские и лабораторные материалы
+4267,economic,4260,4,4267,Կենցաղային և հանրային սննդի նյութեր,Household and public catering materials,Бытовые материалы и материалы для общественного питания
+4268,economic,4260,4,4269,Հատուկ նպատակային այլ նյութեր,Other special-purpose materials,Прочие материалы специального назначения
+4300,economic,4050,2,,Տոկոսավճարներ,Interest payments,Процентные платежи
+4310,economic,4300,3,,Ներքին տոկոսավճարներ,Domestic interest payments,Внутренние процентные платежи
+4311,economic,4310,4,4411,Ներքին արժեթղթերի տոկոսավճարներ,Interest payments on domestic securities,Процентные платежи по внутренним ценным бумагам
+4312,economic,4310,4,4412,Ներքին վարկերի տոկոսավճարներ,Interest payments on domestic loans,Процентные платежи по внутренним кредитам
+4320,economic,4300,3,,Արտաքին տոկոսավճարներ,External interest payments,Внешние процентные платежи
+4321,economic,4320,4,4421,Արտաքին արժեթղթերի գծով տոկոսավճարներ,Interest payments on external securities,Процентные платежи по внешним ценным бумагам
+4322,economic,4320,4,4422,Արտաքին վարկերի գծով տոկոսավճարներ,Interest payments on external loans,Процентные платежи по внешним кредитам
+4330,economic,4300,3,,Փոխառությունների հետ կապված վճարներ,Payments related to borrowings,"Платежи, связанные с заимствованиями"
+4331,economic,4330,4,4431,Փոխանակման կուրսերի բացասական տարբերություն,Negative exchange rate difference,Отрицательная курсовая разница
+4332,economic,4330,4,4432,Տույժեր,Penalties,Пени
+4333,economic,4330,4,4433,Փոխառությունների գծով տուրքեր,Duties on borrowings,Пошлины по заимствованиям
+4400,economic,4050,2,,Սուբսիդիաներ,Subsidies,Субсидии
+4410,economic,4400,3,,Սուբսիդիաներ պետական (համայնքային) կազմակերպություններին,Subsidies to state (community) organisations,Субсидии государственным (общинным) организациям
+4411,economic,4410,4,4511,Սուբսիդիաներ ոչ-ֆինանսական պետական (hամայնքային) կազմակերպություններին,Subsidies to non-financial state (community) organisations,Субсидии нефинансовым государственным (общинным) организациям
+4412,economic,4410,4,4512,Սուբսիդիաներ ֆինանսական պետական (hամայնքային) կազմակերպություններին,Subsidies to financial state (community) organisations,Субсидии финансовым государственным (общинным) организациям
+4420,economic,4400,3,,Սուբսիդիաներ ոչ պետական (ոչ համայնքային) կազմակերպություններին,Subsidies to non-state (non-community) organisations,Субсидии негосударственным (необщинным) организациям
+4421,economic,4420,4,4521,Սուբսիդիաներ ոչ պետական (ոչ hամայնքային) ոչ ֆինանսական կազմակերպություններին,Subsidies to non-state (non-community) non-financial organisations,Субсидии негосударственным (необщинным) нефинансовым организациям
+4422,economic,4420,4,4522,Սուբսիդիաներ ոչ պետական (ոչ hամայնքային) ֆինանսական կազմակերպություններին,Subsidies to non-state (non-community) financial organisations,Субсидии негосударственным (необщинным) финансовым организациям
+4500,economic,4050,2,,Դրամաշնորհներ,Grants,Гранты
+4510,economic,4500,3,,Դրամաշնորհներ օտարերկրյա կառավարություններին,Grants to foreign governments,Гранты иностранным правительствам
+4511,economic,4510,4,4611,Ընթացիկ դրամաշնորհներ օտարերկրյա կառավարություններին,Current grants to foreign governments,Текущие гранты иностранным правительствам
+4512,economic,4510,4,4612,Կապիտալ դրամաշնորհներ օտարերկրյա կառավարություններին,Capital grants to foreign governments,Капитальные гранты иностранным правительствам
+4520,economic,4500,3,,Դրամաշնորհներ միջազգային կազմակերպություններին,Grants to international organisations,Гранты международным организациям
+4521,economic,4520,4,4621,Ընթացիկ դրամաշնորհներ միջազգային կազմակերպություններին,Current grants to international organisations,Текущие гранты международным организациям
+4522,economic,4520,4,4622,Կապիտալ դրամաշնորհներ միջազգային կազմակերպություններին,Capital grants to international organisations,Капитальные гранты международным организациям
+4530,economic,4500,3,,Ընթացիկ դրամաշնորհներ պետական հատվածի այլ մակարդակներին,Current grants to other levels of the public sector,Текущие гранты другим уровням государственного сектора
+4531,economic,4530,4,4637,Ընթացիկ դրամաշնորհներ պետական և համայնքների ոչ առևտրային կազմակերպություններին,Current grants to state and community non-commercial organisations,Текущие гранты государственным и общинным некоммерческим организациям
+4532,economic,4530,4,4638,Ընթացիկ դրամաշնորհներ պետական և համայնքների առևտրային կազմակերպություններին,Current grants to state and community commercial organisations,Текущие гранты государственным и общинным коммерческим организациям
+4533,economic,4530,4,4639,Այլ ընթացիկ դրամաշնորհներ,Other current grants,Прочие текущие гранты
+4534,economic,4533,5,,Տեղական ինքնակառավարման մարմիններին,To local self-government bodies,Органам местного самоуправления
+4535,economic,4534,6,,Երևանի համաքաղաքային ծախսերի ֆինանսավորման համար,For financing the city-wide expenditures of Yerevan,На финансирование общегородских расходов Еревана
+4536,economic,4534,6,,Այլ համայնքներին,To other communities,Другим общинам
+4537,economic,4533,5,,ՀՀ պետական բյուջեին,To the state budget of the RA,В государственный бюджет РА
+4538,economic,4533,5,,Այլ,Other,Прочие
+4540,economic,4500,3,,Կապիտալ դրամաշնորհներ պետական հատվածի այլ մակարդակներին,Capital grants to other levels of the public sector,Капитальные гранты другим уровням государственного сектора
+4541,economic,4540,4,4655,Կապիտալ դրամաշնորհներ պետական և համայնքների ոչ առևտրային կազմակերպություններին,Capital grants to state and community non-commercial organisations,Капитальные гранты государственным и общинным некоммерческим организациям
+4542,economic,4540,4,4656,Կապիտալ դրամաշնորհներ պետական և համայնքների առևտրային կազմակերպություններին,Capital grants to state and community commercial organisations,Капитальные гранты государственным и общинным коммерческим организациям
+4543,economic,4540,4,4657,Այլ կապիտալ դրամաշնորհներ,Other capital grants,Прочие капитальные гранты
+4544,economic,4543,5,,Տեղական ինքնակառավարման մարմիններին,To local self-government bodies (capital grants),Органам местного самоуправления (капитальные гранты)
+4545,economic,4544,6,,Երևանի համաքաղաքային ծախսերի ֆինանսավորման համար,For financing the city-wide expenditures of Yerevan (capital grants),На финансирование общегородских расходов Еревана (капитальные гранты)
+4546,economic,4544,6,,ՀՀ այլ համայնքներին,To other communities of the RA,Другим общинам РА
+4547,economic,4543,5,,ՀՀ պետական բյուջեին,To the state budget of the RA,В государственный бюджет РА
+4548,economic,4543,5,,Այլ,Other,Прочие
+4600,economic,4050,2,,Սոցիալական նպաստներ և կենսաթոշակներ,Social benefits and pensions,Социальные пособия и пенсии
+4601,economic,4600,3,,Սոցիալական ապահովության նպաստներ,Social security benefits,Пособия социального обеспечения
+4610,economic,4600,3,4711,Տնային տնտեսություններին դրամով վճարվող սոցիալական ապահովության վճարներ,Social security payments to households in cash,Выплаты социального обеспечения домашним хозяйствам в денежной форме
+4620,economic,4600,3,4712,Սոցիալական ապահովության բնեղեն նպաստներ ծառայություններ մատուցողներին,In-kind social security benefits to service providers,Натуральные пособия социального обеспечения поставщикам услуг
+4630,economic,4600,3,,Սոցիալական օգնության դրամական արտահայտությամբ նպաստներ (բյուջեից),Social assistance benefits in cash (from the budget),Пособия социальной помощи в денежной форме (из бюджета)
+4631,economic,4630,4,4726,Հուղարկավորության նպաստներ բյուջեից,Funeral benefits from the budget,Пособия на погребение из бюджета
+4632,economic,4630,4,4727,"Կրթական, մշակութային և սպորտային նպաստներ բյուջեից","Education, cultural and sports benefits from the budget","Образовательные, культурные и спортивные пособия из бюджета"
+4633,economic,4630,4,4728,Բնակարանային նպաստներ բյուջեից,Housing benefits from the budget,Жилищные пособия из бюджета
+4634,economic,4630,4,4729,Այլ նպաստներ բյուջեից,Other benefits from the budget,Прочие пособия из бюджета
+4640,economic,4600,3,,Կենսաթոշակներ,Pensions,Пенсии
+4641,economic,4640,4,4741,Կենսաթոշակներ,Pensions,Пенсии
+4700,economic,4050,2,,Այլ ծախսեր,Other expenses,Прочие расходы
+4710,economic,4700,3,,Նվիրատվություններ ոչ կառավարական (հասարակական) կազմակերպություններին,Donations to non-governmental (public) organisations,Пожертвования неправительственным (общественным) организациям
+4711,economic,4710,4,4811,Տնային տնտեսություններին ծառայություններ մատուցող` շահույթ չհետապնդող կազմակերպություններին նվիրատվություններ,Donations to non-profit organisations serving households,"Пожертвования некоммерческим организациям, обслуживающим домашние хозяйства"
+4712,economic,4710,4,4819,Նվիրատվություններ այլ շահույթ չհետապնդող կազմակերպություններին,Donations to other non-profit organisations,Пожертвования прочим некоммерческим организациям
+4720,economic,4700,3,,"Հարկեր, պարտադիր վճարներ և տույժեր, որոնք կառավարման տարբեր մակարդակների կողմից կիրառվում են միմյանց նկատմամբ","Taxes, mandatory payments and penalties applied by different levels of government to each other","Налоги, обязательные платежи и пени, применяемые разными уровнями государственного управления друг к другу"
+4721,economic,4720,4,4821,Աշխատավարձի ֆոնդ,Wage fund,Фонд заработной платы
+4722,economic,4720,4,4822,Այլ հարկեր,Other taxes,Прочие налоги
+4723,economic,4720,4,4823,Պարտադիր վճարներ,Mandatory payments,Обязательные платежи
+4724,economic,4720,4,4824,Պետական հատվածի տարբեր մակարդակների կողմից միմյանց նկատմամբ կիրառվող տույժեր,Penalties applied by different levels of the public sector to each other,"Пени, применяемые разными уровнями государственного сектора друг к другу"
+4730,economic,4700,3,,Դատարանների կողմից նշանակված տույժեր և տուգանքներ,Penalties and fines imposed by courts,"Пени и штрафы, назначенные судами"
+4731,economic,4730,4,4831,Դատարանների կողմից նշանակված տույժեր և տուգանքներ,Penalties and fines imposed by courts,"Пени и штрафы, назначенные судами"
+4740,economic,4700,3,,Բնական աղետներից կամ այլ բնական պատճառներով առաջացած վնասների կամ վնասվածքների վերականգնում,Compensation for damage or injuries caused by natural disasters or other natural causes,"Возмещение ущерба или вреда, причиненного стихийными бедствиями или другими природными причинами"
+4741,economic,4740,4,4841,Բնական աղետներից առաջացած վնասվածքների կամ վնասների վերականգնում,Compensation for injuries or damage caused by natural disasters,"Возмещение ущерба или вреда, причиненного стихийными бедствиями"
+4742,economic,4740,4,4842,Այլ բնական պատճառներով ստացած վնասվածքների վերականգնում,Compensation for injuries caused by other natural causes,"Возмещение вреда, причиненного другими природными причинами"
+4750,economic,4700,3,,Կառավարման մարմինների գործունեության հետեվանքով առաջացած վնասների կամ վնասվածքների վերականգնում,Compensation for damage or injuries caused by the activities of government bodies,"Возмещение ущерба или вреда, причиненного деятельностью органов управления"
+4751,economic,4750,4,4851,Կառավարման մարմինների գործունեության հետևանքով առաջացած վնասվածքների կամ վնասների վերականգնում,Compensation for injuries or damage caused by the activities of government bodies,"Возмещение ущерба или вреда, причиненного деятельностью органов управления"
+4760,economic,4700,3,,Այլ ծախսեր,Other expenses,Прочие расходы
+4761,economic,4760,4,4861,Այլ ծախսեր,Other expenses,Прочие расходы
+4770,economic,4700,3,,Պահուստային միջոցներ,Reserve funds,Резервные средства
+4771,economic,4770,4,4891,Պահուստային միջոցներ,Reserve funds,Резервные средства
+4772,economic,4771,5,,Համայնքի բյուջեի վարչական մասի պահուստային ֆոնդից ֆոնդային մաս կատարվող հատկացումներ,Allocations from the reserve fund of the administrative part of the community budget to the fund part,Отчисления из резервного фонда административной части бюджета общины в фондовую часть
+5000,economic,4000,1,,Ոչ ֆինանսական ակտիվների գծով ծախսեր,Expenditures on non-financial assets,Расходы по нефинансовым активам
+5100,economic,5000,2,,Հիմնական միջոցներ,Fixed assets,Основные средства
+5110,economic,5100,3,,Շենքեր և շինություններ,Buildings and structures,Здания и сооружения
+5111,economic,5110,4,5111,Շենքերի և շինությունների ձեռք բերում,Acquisition of buildings and structures,Приобретение зданий и сооружений
+5112,economic,5110,4,5112,Շենքերի և շինությունների շինարարություն,Construction of buildings and structures,Строительство зданий и сооружений
+5113,economic,5110,4,5113,Շենքերի և շինությունների կապիտալ վերանորոգում,Capital repair of buildings and structures,Капитальный ремонт зданий и сооружений
+5120,economic,5100,3,,Մեքենաներ և սարքավորումներ,Machinery and equipment,Машины и оборудование
+5121,economic,5120,4,5121,Տրանսպորտային սարքավորումներ,Transport equipment,Транспортное оборудование
+5122,economic,5120,4,5122,Վարչական սարքավորումներ,Administrative equipment,Административное оборудование
+5123,economic,5120,4,5129,Այլ մեքենաներ և սարքավորումներ,Other machinery and equipment,Прочие машины и оборудование
+5130,economic,5100,3,,Այլ հիմնական միջոցներ,Other fixed assets,Прочие основные средства
+5131,economic,5130,4,5131,Աճեցվող ակտիվներ,Cultivated assets,Выращиваемые активы
+5132,economic,5130,4,5132,Ոչ նյութական հիմնական միջոցներ,Intangible fixed assets,Нематериальные основные средства
+5133,economic,5130,4,5133,Գեոդեզիական քարտեզագրական ծախսեր,Geodetic and cartographic expenses,Геодезические и картографические расходы
+5134,economic,5130,4,5134,Նախագծահետազոտական ծախսեր,Design and research expenses,Проектно-изыскательские расходы
+5200,economic,5000,2,,Պաշարներ,Inventories,Запасы
+5211,economic,5200,3,5211,Համայնքային նշանակության ռազմավարական պաշարներ,Strategic reserves of community significance,Стратегические запасы общинного значения
+5221,economic,5200,3,5221,Նյութեր և պարագաներ,Materials and supplies,Материалы и принадлежности
+5231,economic,5200,3,5231,Վերավաճառքի համար նախատեսված ապրանքներ,Goods intended for resale,"Товары, предназначенные для перепродажи"
+5241,economic,5200,3,5241,Սպառման նպատակով պահվող պաշարներ,Inventories held for consumption,"Запасы, хранимые для потребления"
+5300,economic,5000,2,,Բարձրարժեք ակտիվներ,Valuables,Ценности
+5311,economic,5300,3,5311,Բարձրարժեք ակտիվներ,Valuables,Ценности
+5400,economic,5000,2,,Չարտադրված ակտիվներ,Non-produced assets,Непроизведенные активы
+5411,economic,5400,3,5411,Հող,Land,Земля
+5421,economic,5400,3,5421,Ընդերքային ակտիվներ,Subsoil assets,Активы недр
+5431,economic,5400,3,5431,Այլ բնական ծագում ունեցող ակտիվներ,Other assets of natural origin,Прочие активы природного происхождения
+5441,economic,5400,3,5441,Ոչ նյութական չարտադրված ակտիվներ,Intangible non-produced assets,Нематериальные непроизведенные активы
+6000,economic,4000,1,,Ոչ ֆինանսական ակտիվների իրացումից մուտքեր,Receipts from the sale of non-financial assets,Поступления от реализации нефинансовых активов
+6100,economic,6000,2,,Հիմնական միջոցների իրացումից մուտքեր,Receipts from the sale of fixed assets,Поступления от реализации основных средств
+6110,economic,6100,3,8111,Անշարժ գույքի իրացումից մուտքեր,Receipts from the sale of real estate,Поступления от реализации недвижимого имущества
+6120,economic,6100,3,8121,Շարժական գույքի իրացումից մուտքեր,Receipts from the sale of movable property,Поступления от реализации движимого имущества
+6130,economic,6100,3,8131,Այլ հիմնական միջոցների իրացումից մուտքեր,Receipts from the sale of other fixed assets,Поступления от реализации прочих основных средств
+6200,economic,6000,2,,Պաշարների իրացումից մուտքեր,Receipts from the sale of inventories,Поступления от реализации запасов
+6210,economic,6200,3,8211,Ռազմավարական համայնքային պաշարների իրացումից մուտքեր,Receipts from the sale of strategic community reserves,Поступления от реализации стратегических общинных запасов
+6220,economic,6200,3,,Այլ պաշարների իրացումից մուտքեր,Receipts from the sale of other inventories,Поступления от реализации прочих запасов
+6221,economic,6220,4,8221,Արտադրական պաշարների իրացումից մուտքեր,Receipts from the sale of production inventories,Поступления от реализации производственных запасов
+6222,economic,6220,4,8222,Վերավաճառքի համար ապրանքների իրացումից մուտքեր,Receipts from the sale of goods for resale,Поступления от реализации товаров для перепродажи
+6223,economic,6220,4,8223,Սպառման համար նախատեսված պաշարների իրացումից մուտքեր,Receipts from the sale of inventories intended for consumption,"Поступления от реализации запасов, предназначенных для потребления"
+6300,economic,6000,2,,Բարձրարժեք ակտիվների իրացումից մուտքեր,Receipts from the sale of valuables,Поступления от реализации ценностей
+6310,economic,6300,3,8311,Բարձրարժեք ակտիվների իրացումից մուտքեր,Receipts from the sale of valuables,Поступления от реализации ценностей
+6400,economic,6000,2,,Չարտադրված ակտիվների իրացումից մուտքեր,Receipts from the sale of non-produced assets,Поступления от реализации непроизведенных активов
+6410,economic,6400,3,8411,Հողի իրացումից մուտքեր,Receipts from the sale of land,Поступления от реализации земли
+6420,economic,6400,3,8412,Օգտակար հանածոների իրացումից մուտքեր,Receipts from the sale of mineral resources,Поступления от реализации полезных ископаемых
+6430,economic,6400,3,8413,Այլ բնական ծագում ունեցող հիմնական միջոցների իրցումից մուտքեր,Receipts from the sale of other fixed assets of natural origin,Поступления от реализации прочих основных средств природного происхождения
+6440,economic,6400,3,8414,Ոչ նյութական չարտադրված ակտիվների իրացումից մուտքեր,Receipts from the sale of intangible non-produced assets,Поступления от реализации нематериальных непроизведенных активов
+8000,balance,,0,,Ընդամենը հավելուրդը կամ դեֆիցիտը (պակասուրդը),Total surplus or deficit,Всего профицит или дефицит
+8010,financing,,0,,Ընդամենը,TOTAL,ВСЕГО
+8100,financing,8010,1,,Ներքին աղբյուրներ,Domestic sources,Внутренние источники
+8110,financing,8100,2,,Փոխառու միջոցներ,Borrowed funds,Заемные средства
+8111,financing,8110,3,,Արժեթղթեր (բացառությամբ բաժնետոմսերի և կապիտալում այլ մասնակցության),Securities (except shares and other equity participation),Ценные бумаги (за исключением акций и иного участия в капитале)
+8112,financing,8111,4,,Թողարկումից և տեղաբաշխումից մուտքեր,Receipts from issuance and placement,Поступления от выпуска и размещения
+8113,financing,8111,4,,Հիմնական գումարի մարում,Repayment of the principal,Погашение основной суммы
+8120,financing,8110,3,,Վարկեր և փոխատվություններ (ստացում և մարում),Loans and borrowings (receipt and repayment),Кредиты и займы (получение и погашение)
+8121,financing,8120,4,,Վարկեր,Loans,Кредиты
+8122,financing,8121,5,,Վարկերի ստացում,Receipt of loans,Получение кредитов
+8123,financing,8122,6,,Պետական բյուջեից,From the state budget,Из государственного бюджета
+8124,financing,8122,6,,Այլ աղբյուրներից,From other sources,Из других источников
+8130,financing,8121,5,,Ստացված վարկերի հիմնական գումարի մարում,Repayment of the principal of loans received,Погашение основной суммы полученных кредитов
+8131,financing,8130,6,,ՀՀ պետական բյուջեին,To the state budget of the RA,В государственный бюджет РА
+8132,financing,8130,6,,Այլ աղբյուրներին,To other sources,Другим источникам
+8140,financing,8120,4,,Փոխատվություններ,Borrowings,Займы
+8141,financing,8140,5,,Բյուջետային փոխատվությունների ստացում,Receipt of budget loans,Получение бюджетных ссуд
+8142,financing,8141,6,,ՀՀ պետական բյուջեից,From the state budget of the RA,Из государственного бюджета РА
+8143,financing,8141,6,,ՀՀ այլ համայնքների բյուջեներից,From the budgets of other communities of the RA,Из бюджетов других общин РА
+8150,financing,8140,5,,Ստացված փոխատվությունների գումարի մարում,Repayment of the amount of borrowings received,Погашение суммы полученных займов
+8151,financing,8150,6,,ՀՀ պետական բյուջեին,To the state budget of the RA,В государственный бюджет РА
+8152,financing,8150,6,,ՀՀ այլ համայնքների բյուջեներին,To the budgets of other communities of the RA,Бюджетам других общин РА
+8160,financing,8100,2,,Ֆինանսական ակտիվներ,Financial assets,Финансовые активы
+8161,financing,8160,3,,Բաժնետոմսեր և կապիտալում այլ մասնակցություն,Shares and other equity participation,Акции и иное участие в капитале
+8162,financing,8160,3,,Համայնքային սեփականության բաժնետոմսերի և կապիտալում համայնքի մասնակցության իրացումից մուտքեր,Receipts from the sale of community-owned shares and of the community's participation in capital,"Поступления от реализации акций, находящихся в собственности общины, и участия общины в капитале"
+8163,financing,8160,3,,"Իրավաբանական անձանց կանոնադրական կապիտալում պետական մասնակցության, պետական սեփականություն հանդիսացող անշարժ գույքի (բացառությամբ հողերի) և անավարտ շինարարության օբյեկտների մասնավորեցումից առաջացած միջոցներից համայնքի բյուջե մասհանումից մուտքեր","Receipts from deductions to the community budget from the privatisation of state participation in legal entities, of state-owned real estate (except land) and of unfinished construction","Поступления от отчислений в бюджет общины из средств от приватизации государственного участия в уставном капитале юридических лиц, государственного недвижимого имущества (кроме земель) и объектов незавершенного строительства"
+8164,financing,8160,3,,Բաժնետոմսեր և կապիտալում այլ մասնակցություն ձեռքբերում,Acquisition of shares and other equity participation,Приобретение акций и иного участия в капитале
+8170,financing,8160,3,,Փոխատվություններ,Borrowings,Займы
+8171,financing,8170,4,,Նախկինում տրամադրված փոխատվությունների դիմաց ստացվող մարումներից մուտքեր,Receipts from the repayment of loans granted earlier,Поступления от погашения ранее предоставленных займов
+8172,financing,8170,4,,Փոխատվությունների տրամադրում,Granting of loans,Предоставление займов
+8190,financing,8160,3,,Համայնքի բյուջեի միջոցների տարեսկզբի ազատ մնացորդը,Free balance of community budget funds at the beginning of the year,Свободный остаток средств бюджета общины на начало года
+8191,financing,8190,4,,Համայնքի բյուջեի վարչական մասի միջոցների տարեսկզբի ազատ մնացորդ,Free balance of funds of the administrative part of the community budget at the beginning of the year,Свободный остаток средств административной части бюджета общины на начало года
+8192,financing,8191,5,,"Ենթակա է ուղղման համայնքի բյուջեի վարչական մասից նախորդ տարում ֆինանսավորման ենթակա, սակայն չֆինանսավորված`առկա պարտավորությունների կատարմանը",To be directed to the fulfilment of existing obligations subject to financing from the administrative part of the community budget in the previous year but not financed,"Подлежит направлению на исполнение имеющихся обязательств, подлежавших финансированию из административной части бюджета общины в предыдущем году, но не профинансированных"
+8193,financing,8191,5,,Ենթակա է ուղղման համայնքի բյուջեի ֆոնդային մաս,To be directed to the fund part of the community budget,Подлежит направлению в фондовую часть бюджета общины
+8194,financing,8190,4,,Համայնքի բյուջեի ֆոնդային մասի միջոցների տարեսկզբի մնացորդ,Balance of funds of the fund part of the community budget at the beginning of the year,Остаток средств фондовой части бюджета общины на начало года
+8195,financing,8194,5,,Առանց վարչական մասի միջոցների տարեսկզբի ազատ մնացորդից ֆոնդային մաս մուտքագրման ենթակա գումարի,Excluding the amount subject to crediting to the fund part from the free balance of funds of the administrative part at the beginning of the year,"За исключением суммы, подлежащей зачислению в фондовую часть из свободного остатка средств административной части на начало года"
+8196,financing,8194,5,,Վարչական մասի միջոցների տարեսկզբի ազատ մնացորդից ֆոնդային մաս մուտքագրման ենթակա գումարը,Amount subject to crediting to the fund part from the free balance of funds of the administrative part at the beginning of the year,"Сумма, подлежащая зачислению в фондовую часть из свободного остатка средств административной части на начало года"
+8197,financing,8160,3,,Համայնքի բյուջեի ֆոնդային մասի ժամանակավոր ազատ միջոցների տրամադրում վարչական մաս,Provision of temporarily free funds of the fund part of the community budget to the administrative part,Предоставление временно свободных средств фондовой части бюджета общины в административную часть
+8198,financing,8160,3,,Համայնքի բյուջեի ֆոնդային մասի ժամանակավոր ազատ միջոցներից վարչական մաս տրամադրված միջոցների վերադարձ ֆոնդային մաս,Return to the fund part of funds provided to the administrative part from temporarily free funds of the fund part of the community budget,"Возврат в фондовую часть средств, предоставленных в административную часть из временно свободных средств фондовой части бюджета общины"
+8199,financing,8160,3,,Համայնքի բյուջեի հաշվում միջոցների մնացորդները հաշվետու ժամանակահատվածում,Balances of funds on the community budget account in the reporting period,Остатки средств на счете бюджета общины в отчетном периоде
+8200,financing,8010,1,,Արտաքին աղբյուրներ,External sources,Внешние источники
+8210,financing,8200,2,,Փոխառու միջոցներ,Borrowed funds,Заемные средства
+8211,financing,8210,3,,Արժեթղթեր (բացառությամբ բաժնետոմսերի և կապիտալում այլ մասնակցության),Securities (except shares and other equity participation),Ценные бумаги (за исключением акций и иного участия в капитале)
+8212,financing,8211,4,,Թողարկումից և տեղաբաշխումից մուտքեր,Receipts from issuance and placement,Поступления от выпуска и размещения
+8213,financing,8211,4,,Հիմնական գումարի մարում,Repayment of the principal,Погашение основной суммы
+8220,financing,8210,3,,Վարկեր և փոխատվություններ (ստացում և մարում),Loans and borrowings (receipt and repayment),Кредиты и займы (получение и погашение)
+8221,financing,8220,4,,Վարկեր,Loans,Кредиты
+8222,financing,8221,5,,Վարկերի ստացում,Receipt of loans,Получение кредитов
+8230,financing,8221,5,,Ստացված վարկերի հիմնական գումարի մարում,Repayment of the principal of loans received,Погашение основной суммы полученных кредитов
+8240,financing,8220,4,,Փոխատվություններ,Borrowings,Займы
+8241,financing,8240,5,,Փոխատվությունների ստացում,Receipt of loans,Получение ссуд
+8250,financing,8240,5,,Ստացված փոխատվությունների գումարի մարում,Repayment of the amount of borrowings received,Погашение суммы полученных займов

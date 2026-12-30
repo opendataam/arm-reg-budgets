@@ -1,0 +1,228 @@
+{
+ "created_at": "2026-12-29T22:30:49+00:00",
+ "duckdb": "2.0.1",
+ "zstd": {
+  "file": "arm_reg_budgets.duckdb.zst",
+  "bytes": 37735365,
+  "database_bytes": 183250944,
+  "database_sha256": "8b267f9aa2bc18ba2966afea16b94a5cc2b1e1f214f81d06ee473eb7f70997b5"
+ },
+ "parquet": [
+  {
+   "name": "dim_budget_line",
+   "kind": "table",
+   "rows": 551,
+   "bytes": 30483
+  },
+  {
+   "name": "dim_community",
+   "kind": "table",
+   "rows": 923,
+   "bytes": 25448
+  },
+  {
+   "name": "dim_document_kind",
+   "kind": "table",
+   "rows": 12,
+   "bytes": 2031
+  },
+  {
+   "name": "dim_indicator",
+   "kind": "table",
+   "rows": 454,
+   "bytes": 23062
+  },
+  {
+   "name": "dim_institution",
+   "kind": "table",
+   "rows": 2012,
+   "bytes": 80701
+  },
+  {
+   "name": "dim_item",
+   "kind": "table",
+   "rows": 6493,
+   "bytes": 280404
+  },
+  {
+   "name": "dim_measure",
+   "kind": "table",
+   "rows": 16,
+   "bytes": 1820
+  },
+  {
+   "name": "dim_part",
+   "kind": "table",
+   "rows": 3,
+   "bytes": 1066
+  },
+  {
+   "name": "dim_region",
+   "kind": "table",
+   "rows": 10,
+   "bytes": 1839
+  },
+  {
+   "name": "dim_statement",
+   "kind": "table",
+   "rows": 9,
+   "bytes": 1808
+  },
+  {
+   "name": "fact_community_budget",
+   "kind": "table",
+   "rows": 412806,
+   "bytes": 1401517
+  },
+  {
+   "name": "fact_community_execution",
+   "kind": "table",
+   "rows": 2483222,
+   "bytes": 9572704
+  },
+  {
+   "name": "fact_community_indicator",
+   "kind": "table",
+   "rows": 217994,
+   "bytes": 983533
+  },
+  {
+   "name": "fact_institution_budget",
+   "kind": "table",
+   "rows": 1241081,
+   "bytes": 5044902
+  },
+  {
+   "name": "fact_region_budget",
+   "kind": "table",
+   "rows": 44604,
+   "bytes": 204400
+  },
+  {
+   "name": "fact_region_execution",
+   "kind": "table",
+   "rows": 117752,
+   "bytes": 673181
+  },
+  {
+   "name": "meta_build",
+   "kind": "table",
+   "rows": 2,
+   "bytes": 560
+  },
+  {
+   "name": "meta_column",
+   "kind": "table",
+   "rows": 214427,
+   "bytes": 610117
+  },
+  {
+   "name": "meta_document",
+   "kind": "table",
+   "rows": 32812,
+   "bytes": 1200612
+  },
+  {
+   "name": "meta_document_link",
+   "kind": "table",
+   "rows": 34886,
+   "bytes": 607118
+  },
+  {
+   "name": "meta_file",
+   "kind": "table",
+   "rows": 23045,
+   "bytes": 1095592
+  },
+  {
+   "name": "meta_sheet",
+   "kind": "table",
+   "rows": 48921,
+   "bytes": 1753937
+  },
+  {
+   "name": "qc_issue",
+   "kind": "table",
+   "rows": 5361,
+   "bytes": 76393
+  },
+  {
+   "name": "qc_summary",
+   "kind": "table",
+   "rows": 15,
+   "bytes": 4344
+  },
+  {
+   "name": "raw_cell",
+   "kind": "table",
+   "rows": 2769611,
+   "bytes": 6619848
+  },
+  {
+   "name": "v_community_annual",
+   "kind": "view",
+   "rows": 239753,
+   "bytes": 3782636
+  },
+  {
+   "name": "v_community_budget",
+   "kind": "view",
+   "rows": 412806,
+   "bytes": 2120156
+  },
+  {
+   "name": "v_community_execution",
+   "kind": "view",
+   "rows": 2483222,
+   "bytes": 14392833
+  },
+  {
+   "name": "v_community_indicator",
+   "kind": "view",
+   "rows": 217994,
+   "bytes": 1310816
+  },
+  {
+   "name": "v_community_summary",
+   "kind": "view",
+   "rows": 5048,
+   "bytes": 251822
+  },
+  {
+   "name": "v_coverage",
+   "kind": "view",
+   "rows": 445,
+   "bytes": 4959
+  },
+  {
+   "name": "v_document",
+   "kind": "view",
+   "rows": 32812,
+   "bytes": 858734
+  },
+  {
+   "name": "v_institution_budget",
+   "kind": "view",
+   "rows": 1241081,
+   "bytes": 10564264
+  },
+  {
+   "name": "v_region_budget",
+   "kind": "view",
+   "rows": 44604,
+   "bytes": 406051
+  },
+  {
+   "name": "v_region_execution",
+   "kind": "view",
+   "rows": 117752,
+   "bytes": 810495
+  },
+  {
+   "name": "v_source",
+   "kind": "view",
+   "rows": 48921,
+   "bytes": 1966261
+  }
+ ]
+}
